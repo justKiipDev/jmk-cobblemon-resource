@@ -1,0 +1,979 @@
+[13Jun2026 17:51:35.285] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeserver, --fml.neoForgeVersion, 21.1.233, --fml.fmlVersion, 4.0.42, --fml.mcVersion, 1.21.1, --fml.neoFormVersion, 20240808.144430, nogui]
+[13Jun2026 17:51:35.290] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: JVM identified as Ubuntu OpenJDK 64-Bit Server VM 21.0.11+10-1-24.04.2-Ubuntu
+[13Jun2026 17:51:35.293] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher 11.0.5+main.901c6ea8 starting: java version 21.0.11 by Ubuntu; OS Linux arch amd64 version 6.8.0-106-generic
+[13Jun2026 17:51:36.160] [main/INFO] [net.neoforged.fml.loading.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is forgeserver
+[13Jun2026 17:51:36.348] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=union:/home/minecraft/poke-server/libraries/net/fabricmc/sponge-mixin/0.15.2+mixin.0.8.7/sponge-mixin-0.15.2+mixin.0.8.7.jar%2373!/ Service=ModLauncher Env=SERVER
+[13Jun2026 17:51:36.714] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "server-1.21.1-20240808.144430-srg.jar" [locator: production server provider +net.neoforged:neoforge:21.1.233:server]
+[13Jun2026 17:51:36.755] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "neoforge-21.1.233-universal.jar" [locator: PathBasedLocator[name=neoforge, paths=[libraries/net/neoforged/neoforge/21.1.233/neoforge-21.1.233-universal.jar]], reader: mod manifest]
+[13Jun2026 17:51:36.763] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "~nonexistent" [locator: org.sinytra.connector.locator.ConnectorEarlyLocatorBootstrap@7383eae2]
+[13Jun2026 17:51:36.786] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "accessories-neoforge-1.1.0-beta.53+1.21.1.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:36.795] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "alternate_current-mc1.21-1.9.0.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:36.801] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "antixray-neoforge-1.4.8+1.21.1.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:36.807] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "architectury-13.0.8-neoforge.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:36.814] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "artifacts-neoforge-13.2.1.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:36.820] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "athena-neoforge-1.21.1-4.0.6.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:36.828] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "badgebox-neoforge-1.3.0.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:36.833] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "baguettelib-1.21.1-NeoForge-2.0.3.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:36.838] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "balm-neoforge-1.21.1-21.0.58.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:36.843] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "c2me-neoforge-mc1.21.1-0.3.0+alpha.0.93.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:36.849] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "carryon-neoforge-1.21.1-2.2.4.4.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:36.857] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "CarryOnAeroCompat-1.21.1-1.1.1.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:36.863] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "catchrate-display-neoforge-2.8.22.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:36.898] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "chipped-neoforge-1.21.1-4.0.2.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:36.901] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "Chunky-NeoForge-1.4.23.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:36.907] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "cobbledgacha-neoforge-1.21.1-3.0.3.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:36.911] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "CobbleDollars-neoforge-2.0.0+Beta-5.1+1.21.1.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:36.918] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "CobbleFurnies-neoforge-1.1.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:36.924] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "cobbleloots-neoforge-2.3.0.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:36.973] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "Cobblemon-neoforge-1.7.3+1.21.1.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:36.978] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "cobblemon_industries-neoforge-1.3.2.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:36.982] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "cobblemon_poke_labs-neoforge-1.1.2.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:36.986] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "cobblemon_simple_center-neoforge-1.2.1.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:36.991] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "cobblemonalphas-1.4.1.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:36.995] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "cobblemonboxlink-neoforge-1.21.1-1.0.6.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:36.999] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "cobblemonpokemonbadges-neoforge-0.1.1.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:37.006] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "cobblemonraiddens-neoforge-0.11.0+1.21.1.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:37.011] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "CobblemonSizeVariationNeoforge-1.4.0+1.7.0.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:37.015] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "cobblemore_lib-neoforge-1.2.10.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:37.019] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "cobblenav-neoforge-2.3.3.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:37.023] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "cobblestats-neoforge-1.9.2+1.21.1.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:37.027] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "cobbleworkers-neoforge-2.0.4+1.7.0.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:37.032] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "Cobbreeding-neoforge-2.2.1.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:37.037] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "comforts-neoforge-9.0.5+1.21.1.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:37.042] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "copycats-3.0.4+mc.1.21.1-neoforge.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:37.057] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "create-1.21.1-6.0.10.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:37.062] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "create-aeronautics-bundled-1.21.1-1.2.1.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:37.069] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "create_connected-1.2.0-mc1.21.1.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:37.074] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "createaddition-1.5.11.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:37.077] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "createdieselgenerators-1.21.1-1.3.12.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:37.081] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "createoreexcavation-1.21-1.6.8.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:37.085] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "createpropulsion-1.1.4.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:37.089] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "curios-neoforge-9.5.1+1.21.1.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:37.092] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "dtcobblemon-1.2.0-BETA04.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:37.097] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "dtterralith-1.3.0.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:37.102] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "dynamictrees-neoforge-1.21.1-1.7.0.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:37.106] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "DynamicTreesPlus-neoforge-1.21.1-1.3.2.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:37.117] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "ExplorersCompass-1.21.1-3.4.0-neoforge.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:37.129] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "ferritecore-7.0.3-neoforge.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:37.132] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "fightorflight-neoforge-0.10.7.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:37.138] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "forgified-fabric-api-0.116.7+2.2.4+1.21.1.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:37.141] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "geckolib-neoforge-1.21.1-4.8.4.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:37.146] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "gravestone-neoforge-1.21.1-1.0.37.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:37.150] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "gravestonecurioscompat-1.21.1-NeoForge-4.0.2.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:37.154] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "immersivelanterns-neoforge-1.0.6-1.21.1.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:37.158] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "incontrol-1.21-10.2.6.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:37.162] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "interiors-1.21.1-neoforge-0.6.1.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:37.167] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "ironfurnaces-neoforge-1.21.1-4.3.2.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:37.171] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "jei-1.21.1-neoforge-19.27.0.340.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:37.173] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "kotlinforforge-5.11.0-all.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:37.178] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "krypton_fnp-neoforge-1.21.1-0.2.28.1-1.21.1.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:37.183] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "lasers-fakemon-pack-1.5.5.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:37.245] [main/WARN] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Skipping jar. File /home/minecraft/poke-server/mods/LegendaryMonuments-7.0-NeoforgeUNSTABLE.jar is a Fabric mod and cannot be loaded
+[13Jun2026 17:51:37.249] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "lithium-neoforge-0.15.3+mc1.21.1.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:37.254] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "lithostitched-1.7.7-neoforge-21.1.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:37.258] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "lootr-neoforge-1.21.1-1.11.37.120.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:37.260] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "lootrmon-neoforge-1.21.1-0.0.0.3.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:37.274] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "mega_showdown-neoforge-1.8.4+1.7.3+1.21.1.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:37.282] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "modernfix-neoforge-5.27.11+mc1.21.1.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:37.287] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "more-radical-trainers-1.8.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:37.290] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "MoreCobblemonTweaks-neoforge-1.3.3.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:37.295] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "MythsAndLegends-neoforge-1.9.0.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:37.298] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "NaturesCompass-1.21.1-3.4.0-neoforge.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:37.302] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "noisium-neoforge-2.7.0+mc1.21-1.21.1.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:37.306] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "owo-lib-neoforge-0.12.15.5-beta.1+1.21.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:37.311] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "pasturelootnf-0.1.0+1.21.1.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:37.313] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "Radical Gyms & Structures - RGS.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:37.316] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "rctapi-neoforge-1.21.1-0.15.2-beta.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:37.323] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "rctmod-neoforge-1.21.1-0.18.1-beta.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:37.328] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "resourcefullib-neoforge-1.21-3.0.12.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:37.333] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "sable-neoforge-1.21.1-1.2.2.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:37.337] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "SafePastures-1.1.1+1.21.1.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:37.341] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "servercore-neoforge-1.5.17+1.21.1.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:37.346] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "SimpleTMs-neoforge-2.3.3.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:37.349] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "skinrestorer-2.7.0+1.21-neoforge.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:37.355] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "sophisticatedbackpacks-1.21.1-3.25.49.1791.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:37.359] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "sophisticatedcore-1.21.1-1.4.42.1892.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:37.364] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "sophisticatedstorage-1.21.1-1.5.52.1756.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:37.368] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "spark-1.10.124-neoforge.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:37.374] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "TAB v5.5.0 1.20.5 - 1.21.1.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:37.377] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "tectonic-3.0.22-neoforge-21.1.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:37.379] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "TerraBlender-neoforge-1.21.1-4.1.0.8.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:37.384] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "Terralith_1.21.x_v2.5.8.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:37.386] [main/WARN] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Skipping jar. File /home/minecraft/poke-server/mods/trinkets-3.10.0.jar is a Fabric mod and cannot be loaded
+[13Jun2026 17:51:37.390] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "txnilib-neoforge-1.0.24-1.21.1.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:37.394] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "voicechat-neoforge-1.21.1-2.6.18.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:37.398] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "VS-Sable-HoseConnectors-0.1.6-1.21.1.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:37.402] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "waystones-neoforge-1.21.1-21.1.33.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:37.408] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "zamega-neoforge-1.7.3.jar" [locator: {mods folder locator at /home/minecraft/poke-server/mods}, reader: mod manifest]
+[13Jun2026 17:51:39.599] [main/WARN] [net.neoforged.jarjar.selection.JarSelector/]: Attempted to select a dependency jar for JarJar which was passed in as source: library:net.fabricmc.loader. Using Mod File: /~nonexistent
+[13Jun2026 17:51:39.600] [main/INFO] [net.neoforged.fml.loading.moddiscovery.locators.JarInJarDependencyLocator/]: Found 116 dependencies adding them to mods collection
+[13Jun2026 17:51:39.600] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "c2me-fixes-worldgen-threading-issues-mc1.21.1-0.3.0+alpha.0.93.jar" [parent: c2me-neoforge-mc1.21.1-0.3.0+alpha.0.93.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.600] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "kuma-api-neoforge-21.0.8+1.21.jar" [parent: balm-neoforge-1.21.1-21.0.58.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.600] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "fabric-renderer-api-v1-3.4.1+9125b6dc19.jar" [parent: forgified-fabric-api-0.116.7+2.2.4+1.21.1.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.600] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "glsl-processor-0.2.3.jar" [parent: veil-neoforge-1.21.1-4.0.0.jar, locator: jarinjar]
+[13Jun2026 17:51:39.601] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "sewlia-config-1.0.0-20250810.044244-13.jar" [parent: krypton_fnp-neoforge-1.21.1-0.2.28.1-1.21.1.jar, locator: jarinjar]
+[13Jun2026 17:51:39.601] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "ponder-neoforge-1.0.82+mc1.21.1.jar" [parent: create-1.21.1-6.0.10.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.601] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "c2me-rewrites-chunk-serializer-mc1.21.1-0.3.0+alpha.0.93.jar" [parent: c2me-neoforge-mc1.21.1-0.3.0+alpha.0.93.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.602] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "fabric-item-api-v1-11.2.0+0c57911319.jar" [parent: forgified-fabric-api-0.116.7+2.2.4+1.21.1.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.602] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "fabric-rendering-fluids-v1-3.1.6+a51883b219.jar" [parent: forgified-fabric-api-0.116.7+2.2.4+1.21.1.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.602] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "c2me-opts-natives-math-mc1.21.1-0.3.0+alpha.0.93.jar" [parent: c2me-neoforge-mc1.21.1-0.3.0+alpha.0.93.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.602] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "c2me-fixes-general-threading-issues-mc1.21.1-0.3.0+alpha.0.93.jar" [parent: c2me-neoforge-mc1.21.1-0.3.0+alpha.0.93.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.602] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "netty-0.1.4.1.jar" [parent: owo-lib-neoforge-0.12.15.5-beta.1+1.21.jar, locator: jarinjar]
+[13Jun2026 17:51:39.602] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "fabric-convention-tags-v1-2.1.5+7f945d5b19.jar" [parent: forgified-fabric-api-0.116.7+2.2.4+1.21.1.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.602] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "endec-0.1.8.1.jar" [parent: owo-lib-neoforge-0.12.15.5-beta.1+1.21.jar, locator: jarinjar]
+[13Jun2026 17:51:39.602] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "kotlinx-coroutines-core-jvm-1.10.2.jar" [parent: kotlinforforge-5.11.0-all.jar, locator: jarinjar]
+[13Jun2026 17:51:39.603] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "fabric-block-view-api-v2-1.0.11+e9036fd419.jar" [parent: forgified-fabric-api-0.115.6+2.1.0+1.21.1.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.603] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "fabric-command-api-v2-2.2.28+36d727be19.jar" [parent: forgified-fabric-api-0.115.6+2.1.0+1.21.1.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.603] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "fabric-convention-tags-v2-2.11.1+87e5848019.jar" [parent: forgified-fabric-api-0.116.7+2.2.4+1.21.1.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.603] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "fabric-data-attachment-api-v1-1.4.5+26d408aa19.jar" [parent: forgified-fabric-api-0.116.7+2.2.4+1.21.1.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.603] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "jctools-core-4.0.5.jar" [parent: c2me-neoforge-mc1.21.1-0.3.0+alpha.0.93.jar, locator: jarinjar]
+[13Jun2026 17:51:39.603] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "jgraphx-4.2.2.jar" [parent: rctmod-neoforge-1.21.1-0.18.1-beta.jar, locator: jarinjar]
+[13Jun2026 17:51:39.604] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "veil-neoforge-1.21.1-4.0.0.jar" [parent: sable-neoforge-1.21.1-1.2.2.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.604] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "c2me-opts-math-mc1.21.1-0.3.0+alpha.0.93.jar" [parent: c2me-neoforge-mc1.21.1-0.3.0+alpha.0.93.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.604] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "dev.simulated_team.simulated.simulated-neoforge-1.21.1-1.2.1.jar" [parent: create-aeronautics-bundled-1.21.1-1.2.1.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.604] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "kotlin-stdlib-jdk7-2.3.0.jar" [parent: kotlinforforge-5.11.0-all.jar, locator: jarinjar]
+[13Jun2026 17:51:39.604] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "fabric-screen-api-v1-2.0.25+4228281319.jar" [parent: forgified-fabric-api-0.115.6+2.1.0+1.21.1.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.604] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "dazzleconf-core-1.3.0-M2.jar" [parent: servercore-neoforge-1.5.17+1.21.1.jar, locator: jarinjar]
+[13Jun2026 17:51:39.604] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "reactive-streams-1.0.4.jar" [parent: c2me-neoforge-mc1.21.1-0.3.0+alpha.0.93.jar, locator: jarinjar]
+[13Jun2026 17:51:39.604] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "kotlin-stdlib-jdk8-2.3.0.jar" [parent: kotlinforforge-5.11.0-all.jar, locator: jarinjar]
+[13Jun2026 17:51:39.604] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "jgrapht-core-1.5.2.jar" [parent: rctmod-neoforge-1.21.1-0.18.1-beta.jar, locator: jarinjar]
+[13Jun2026 17:51:39.605] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "c2me-base-mc1.21.1-0.3.0+alpha.0.93-all.jar" [parent: c2me-neoforge-mc1.21.1-0.3.0+alpha.0.93.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.605] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "cloth-config-neoforge-15.0.140-neoforge.jar" [parent: cobblemonraiddens-neoforge-0.11.0+1.21.1.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.605] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "forgified-fabric-api-0.115.6+2.1.0+1.21.1.jar" [parent: txnilib-neoforge-1.0.24-1.21.1.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.605] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "c2me-fixes-worldgen-vanilla-bugs-mc1.21.1-0.3.0+alpha.0.93.jar" [parent: c2me-neoforge-mc1.21.1-0.3.0+alpha.0.93.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.605] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "fabric-content-registries-v0-8.0.19+5e0d320019.jar" [parent: forgified-fabric-api-0.116.7+2.2.4+1.21.1.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.605] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "kotlinx-serialization-json-jvm-1.9.0.jar" [parent: kotlinforforge-5.11.0-all.jar, locator: jarinjar]
+[13Jun2026 17:51:39.605] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "bytecodecs-1.1.2.jar" [parent: resourcefullib-neoforge-1.21-3.0.12.jar, locator: jarinjar]
+[13Jun2026 17:51:39.606] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "snakeyaml-2.6.jar" [parent: servercore-neoforge-1.5.17+1.21.1.jar, locator: jarinjar]
+[13Jun2026 17:51:39.606] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "exp4j-0.4.8.jar" [parent: c2me-neoforge-mc1.21.1-0.3.0+alpha.0.93.jar, locator: jarinjar]
+[13Jun2026 17:51:39.606] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found gamelibrary file "mixinextras-neoforge-0.5.3.jar" [parent: neoforge-21.1.233-universal.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.606] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "fabric-game-rule-api-v1-1.0.53+36d727be19.jar" [parent: forgified-fabric-api-0.115.6+2.1.0+1.21.1.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.606] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "fabric-api-lookup-api-v1-1.6.71+c290471319.jar" [parent: forgified-fabric-api-0.116.7+2.2.4+1.21.1.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.606] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "jheaps-0.14.jar" [parent: rctmod-neoforge-1.21.1-0.18.1-beta.jar, locator: jarinjar]
+[13Jun2026 17:51:39.606] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "c2me-fixes-chunkio-threading-issues-mc1.21.1-0.3.0+alpha.0.93.jar" [parent: c2me-neoforge-mc1.21.1-0.3.0+alpha.0.93.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.606] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "c2me-client-uncapvd-mc1.21.1-0.3.0+alpha.0.93.jar" [parent: c2me-neoforge-mc1.21.1-0.3.0+alpha.0.93.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.606] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "c2me-opts-dfc-mc1.21.1-0.3.0+alpha.0.93.jar" [parent: c2me-neoforge-mc1.21.1-0.3.0+alpha.0.93.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.606] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "kotlin-stdlib-2.3.0.jar" [parent: kotlinforforge-5.11.0-all.jar, locator: jarinjar]
+[13Jun2026 17:51:39.607] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "toml4j-0.7.2.jar" [parent: antixray-neoforge-1.4.8+1.21.1.jar, locator: jarinjar]
+[13Jun2026 17:51:39.607] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "fabric-entity-events-v1-1.8.0+5ede667619.jar" [parent: forgified-fabric-api-0.116.7+2.2.4+1.21.1.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.607] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "fabric-loot-api-v2-3.0.15+a3ee712d19.jar" [parent: forgified-fabric-api-0.115.6+2.1.0+1.21.1.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.607] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "MixinSquared-0.2.0-beta.6.jar" [parent: mixinsquared-neoforge-0.2.0-beta.6.jar, locator: jarinjar]
+[13Jun2026 17:51:39.607] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "fabric-loot-api-v3-1.0.3+333dfad919.jar" [parent: forgified-fabric-api-0.115.6+2.1.0+1.21.1.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.607] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "fabric-rendering-data-attachment-v1-0.3.49+73761d2e19.jar" [parent: forgified-fabric-api-0.115.6+2.1.0+1.21.1.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.607] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "kotlinx-serialization-core-jvm-1.9.0.jar" [parent: kotlinforforge-5.11.0-all.jar, locator: jarinjar]
+[13Jun2026 17:51:39.607] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "fabric-networking-api-v1-4.3.0+30a980d919.jar" [parent: forgified-fabric-api-0.116.7+2.2.4+1.21.1.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.608] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found gamelibrary file "Registrate-MC1.21-1.3.0+67.jar" [parent: create-1.21.1-6.0.10.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.608] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "c2me-rewrites-chunkio-mc1.21.1-0.3.0+alpha.0.93.jar" [parent: c2me-neoforge-mc1.21.1-0.3.0+alpha.0.93.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.608] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "c2me-opts-allocs-mc1.21.1-0.3.0+alpha.0.93.jar" [parent: c2me-neoforge-mc1.21.1-0.3.0+alpha.0.93.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.608] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "fabric-lifecycle-events-v1-2.6.0+e40d8add19.jar" [parent: forgified-fabric-api-0.116.7+2.2.4+1.21.1.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.608] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "asyncutil-0.1.0.jar" [parent: c2me-neoforge-mc1.21.1-0.3.0+alpha.0.93.jar, locator: jarinjar]
+[13Jun2026 17:51:39.608] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "fabric-key-binding-api-v1-1.0.47+62cc7ce119.jar" [parent: forgified-fabric-api-0.115.6+2.1.0+1.21.1.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.608] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "fabric-client-tags-api-v1-1.1.15+e053909619.jar" [parent: forgified-fabric-api-0.115.6+2.1.0+1.21.1.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.608] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "fabric-transfer-api-v1-5.4.3+a25cb45619.jar" [parent: forgified-fabric-api-0.116.7+2.2.4+1.21.1.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.608] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "dazzleconf-ext-snakeyaml-1.3.0-M2.jar" [parent: servercore-neoforge-1.5.17+1.21.1.jar, locator: jarinjar]
+[13Jun2026 17:51:39.608] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "c2me-threading-lighting-mc1.21.1-0.3.0+alpha.0.93.jar" [parent: c2me-neoforge-mc1.21.1-0.3.0+alpha.0.93.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.608] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "jankson-0.1.5.1.jar" [parent: owo-lib-neoforge-0.12.15.5-beta.1+1.21.jar, locator: jarinjar]
+[13Jun2026 17:51:39.608] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "apfloat-1.15.0.jar" [parent: rctmod-neoforge-1.21.1-0.18.1-beta.jar, locator: jarinjar]
+[13Jun2026 17:51:39.608] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "net.neoforged.neoforge-coremods-21.1.233.jar" [parent: neoforge-21.1.233-universal.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.609] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "fabric-model-loading-api-v1-2.1.0+6e8f52c719.jar" [parent: forgified-fabric-api-0.116.7+2.2.4+1.21.1.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.609] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "dev.eriksonn.aeronautics.aeronautics-neoforge-1.21.1-1.2.1.jar" [parent: create-aeronautics-bundled-1.21.1-1.2.1.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.609] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "fabric-screen-handler-api-v1-1.3.90+8dbc56dd19.jar" [parent: forgified-fabric-api-0.116.7+2.2.4+1.21.1.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.609] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "fabric-resource-loader-v0-1.3.1+4ea8954419.jar" [parent: forgified-fabric-api-0.115.6+2.1.0+1.21.1.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.609] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "fabric-rendering-v1-5.1.0+1a09bd5a19.jar" [parent: forgified-fabric-api-0.116.7+2.2.4+1.21.1.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.609] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "fabric-renderer-indigo-1.7.1+9125b6dc19.jar" [parent: forgified-fabric-api-0.116.7+2.2.4+1.21.1.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.609] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found gamelibrary file "mixinsquared-neoforge-0.2.0-beta.6.jar" [parent: c2me-neoforge-mc1.21.1-0.3.0+alpha.0.93.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.609] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "yabn-1.0.3.jar" [parent: resourcefullib-neoforge-1.21-3.0.12.jar, locator: jarinjar]
+[13Jun2026 17:51:39.609] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "kotlinx-coroutines-jdk8-1.10.2.jar" [parent: kotlinforforge-5.11.0-all.jar, locator: jarinjar]
+[13Jun2026 17:51:39.609] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "c2me-rewrites-chunk-system-mc1.21.1-0.3.0+alpha.0.93.jar" [parent: c2me-neoforge-mc1.21.1-0.3.0+alpha.0.93.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.609] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "rxjava-3.1.12.jar" [parent: c2me-neoforge-mc1.21.1-0.3.0+alpha.0.93.jar, locator: jarinjar]
+[13Jun2026 17:51:39.609] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "molang-compiler-3.1.1.19.jar" [parent: veil-neoforge-1.21.1-4.0.0.jar, locator: jarinjar]
+[13Jun2026 17:51:39.609] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "fabric-particles-v1-4.0.2+824f924c19.jar" [parent: forgified-fabric-api-0.115.6+2.1.0+1.21.1.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.610] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "c2me-opts-worldgen-vanilla-mc1.21.1-0.3.0+alpha.0.93.jar" [parent: c2me-neoforge-mc1.21.1-0.3.0+alpha.0.93.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.610] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "c2me-opts-scheduling-mc1.21.1-0.3.0+alpha.0.93.jar" [parent: c2me-neoforge-mc1.21.1-0.3.0+alpha.0.93.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.610] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "fabric-transitive-access-wideners-v1-6.2.0+6c854b6f19.jar" [parent: forgified-fabric-api-0.115.6+2.1.0+1.21.1.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.610] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "jgrapht-ext-1.5.2.jar" [parent: rctmod-neoforge-1.21.1-0.18.1-beta.jar, locator: jarinjar]
+[13Jun2026 17:51:39.610] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "dev.ryanhcode.offroad.offroad-neoforge-1.21.1-1.2.1.jar" [parent: create-aeronautics-bundled-1.21.1-1.2.1.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.610] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "jankson-1.2.2.jar" [parent: owo-lib-neoforge-0.12.15.5-beta.1+1.21.jar, locator: jarinjar]
+[13Jun2026 17:51:39.610] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "gson-0.1.5.1.jar" [parent: owo-lib-neoforge-0.12.15.5-beta.1+1.21.jar, locator: jarinjar]
+[13Jun2026 17:51:39.610] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "fabric-api-base-0.4.42+d1308dedd1.jar" [parent: owo-lib-neoforge-0.12.15.5-beta.1+1.21.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.610] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "fabric-blockrenderlayer-v1-1.1.52+c290471319.jar" [parent: forgified-fabric-api-0.116.7+2.2.4+1.21.1.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.610] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "fabric-block-api-v1-1.1.0+b0c22bb819.jar" [parent: forgified-fabric-api-0.116.7+2.2.4+1.21.1.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.610] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "c2me-server-utils-mc1.21.1-0.3.0+alpha.0.93.jar" [parent: c2me-neoforge-mc1.21.1-0.3.0+alpha.0.93.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.610] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "thedarkcolour.kfflang-5.11.0.jar" [parent: kotlinforforge-5.11.0-all.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.610] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "spectrelib-neoforge-0.17.2+1.21.jar" [parent: comforts-neoforge-9.0.5+1.21.1.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.611] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found gamelibrary file "thedarkcolour.kfflib-5.11.0.jar" [parent: kotlinforforge-5.11.0-all.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.611] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "fabric-resource-conditions-api-v1-4.3.0+5bdd099819.jar" [parent: forgified-fabric-api-0.115.6+2.1.0+1.21.1.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.611] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "java-client-3.2.1-SNAPSHOT.jar" [parent: skinrestorer-2.7.0+1.21-neoforge.jar, locator: jarinjar]
+[13Jun2026 17:51:39.611] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "thedarkcolour.kffmod-5.11.0.jar" [parent: kotlinforforge-5.11.0-all.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.612] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "kotlin-reflect-2.3.0.jar" [parent: kotlinforforge-5.11.0-all.jar, locator: jarinjar]
+[13Jun2026 17:51:39.612] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "sable-companion-common-1.21.1-1.6.0.jar" [parent: createdieselgenerators-1.21.1-1.3.12.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.612] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "flywheel-neoforge-1.21.1-1.0.6.jar" [parent: create-1.21.1-6.0.10.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.612] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "velocity-native-3.4.0-SNAPSHOT.jar" [parent: krypton_fnp-neoforge-1.21.1-0.2.28.1-1.21.1.jar, locator: jarinjar]
+[13Jun2026 17:51:39.612] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "fabric-item-group-api-v1-4.1.7+e324903319.jar" [parent: forgified-fabric-api-0.115.6+2.1.0+1.21.1.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.612] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "fabric-gametest-api-v1-2.0.5+29f188ce19.jar" [parent: forgified-fabric-api-0.115.6+2.1.0+1.21.1.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.612] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "c2me-notickvd-mc1.21.1-0.3.0+alpha.0.93.jar" [parent: c2me-neoforge-mc1.21.1-0.3.0+alpha.0.93.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.612] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "fabric-biome-api-v1-13.0.31+1e62d33c19.jar" [parent: forgified-fabric-api-0.115.6+2.1.0+1.21.1.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.612] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "c2me-opts-worldgen-general-mc1.21.1-0.3.0+alpha.0.93.jar" [parent: c2me-neoforge-mc1.21.1-0.3.0+alpha.0.93.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.612] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "c2me-opts-chunkio-mc1.21.1-0.3.0+alpha.0.93.jar" [parent: c2me-neoforge-mc1.21.1-0.3.0+alpha.0.93.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.613] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "fabric-registry-sync-v0-5.3.1+f9aace1619.jar" [parent: forgified-fabric-api-0.116.7+2.2.4+1.21.1.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.613] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "fabric-recipe-api-v1-5.0.15+59440bcc19.jar" [parent: forgified-fabric-api-0.116.7+2.2.4+1.21.1.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.613] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "fabric-object-builder-api-v1-15.2.1+cc242efd19.jar" [parent: forgified-fabric-api-0.115.6+2.1.0+1.21.1.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.613] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "fabric-sound-api-v1-1.0.23+10b84f8419.jar" [parent: forgified-fabric-api-0.115.6+2.1.0+1.21.1.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.613] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "fabric-message-api-v1-6.0.14+6a754fce19.jar" [parent: forgified-fabric-api-0.116.7+2.2.4+1.21.1.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.613] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "expandability-neoforge-12.0.0.jar" [parent: artifacts-neoforge-13.2.1.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.613] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "fabric-data-generation-api-v1-20.2.34+a4c3605619.jar" [parent: forgified-fabric-api-0.116.7+2.2.4+1.21.1.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.613] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "fabric-events-interaction-v0-0.7.13+86e0887119.jar" [parent: forgified-fabric-api-0.116.7+2.2.4+1.21.1.jar, locator: jarinjar, reader: mod manifest]
+[13Jun2026 17:51:39.866] [main/INFO] [org.sinytra.connector.locator.FabricModsDiscoverer/SCAN]: Fabric mod metadata not found in jar kotlinforforge.all, ignoring
+[13Jun2026 17:51:40.409] [main/INFO] [org.sinytra.connector.locator.DependencyResolver/]: Dependency resolution found 4 candidates to load
+[13Jun2026 17:51:41.070] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "trinkets-3.10.0$cardinal-components-base-6.1.0_mapped_moj_1.21.1.jar" [locator: org.sinytra.connector.locator.ConnectorLocator@bcec031]
+[13Jun2026 17:51:41.071] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "trinkets-3.10.0$cardinal-components-entity-6.1.0_mapped_moj_1.21.1.jar" [locator: org.sinytra.connector.locator.ConnectorLocator@bcec031]
+[13Jun2026 17:51:41.071] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "LegendaryMonuments-7.0-NeoforgeUNSTABLE_mapped_moj_1.21.1.jar" [locator: org.sinytra.connector.locator.ConnectorLocator@bcec031]
+[13Jun2026 17:51:41.071] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "trinkets-3.10.0_mapped_moj_1.21.1.jar" [locator: org.sinytra.connector.locator.ConnectorLocator@bcec031]
+[13Jun2026 17:51:41.100] [main/INFO] [net.neoforged.fml.loading.moddiscovery.locators.JarInJarDependencyLocator/]: Found 2 dependencies adding them to mods collection
+[13Jun2026 17:51:41.101] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "org.sinytra.connector-2.0.0-beta.14+1.21.1-mod.jar" [parent: , locator: org.sinytra.connector.locator.ConnectorLocator@bcec031, reader: mod manifest]
+[13Jun2026 17:51:41.101] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found gamelibrary file "runtime-1.0.0+1.21.1.jar" [parent: , locator: org.sinytra.connector.locator.ConnectorLocator@bcec031, reader: mod manifest]
+[13Jun2026 17:51:41.110] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/]: 
+     Mod List:
+		Name Version (Mod Id)
+
+		Accessories 1.1.0-beta.53+1.21.1 (accessories)
+		Alternate Current 1.9.0 (alternate_current)
+		AntiXray 1.4.8 (antixray)
+		Architectury 13.0.8 (architectury)
+		Artifacts 13.2.1 (artifacts)
+		Athena 4.0.6 (athena)
+		Badge Box 1.1.1 (badgebox)
+		BaguetteLib 2.0.3 (baguettelib)
+		Balm 21.0.58 (balm)
+		Cardinal Components API (base) 6.1.0 (cardinal_components_base)
+		Cardinal Components API (entities) 6.1.0 (cardinal_components_entity)
+		Carry On 2.2.4 (carryon)
+		Carry On + Create Aeronautics Compat 1.1.1 (carryonaerocompat)
+		Chipped 4.0.2 (chipped)
+		Chunky 1.4.23 (chunky)
+		Cloth Config v15 API 15.0.140 (cloth_config)
+		Cobbled Gacha 3.0.3 (cobbledgacha)
+		CobbleDollars 2.0.0+Beta-5.1+1.21.1 (cobbledollars)
+		CobbleFurnies 1.1 (cobblefurnies)
+		Cobbleloots: Loot Balls and More! 2.3.0 (cobbleloots)
+		Cobblemon 1.7.3+1.21.1 (cobblemon)
+		Cobblemon Box Link 1.0.6 (cobblemonboxlink)
+		Cobblemon Catch Rate Display 2.8.22 (catchrate_display)
+		Cobblemon Fight or Flight 0.10.7 (fightorflight)
+		Cobblemon Pasture Loot NeoForged 0.1.0+1.21.1 (pasturelootnf)
+		Cobblemon Pokemon Badges 0.1.1 (cobblemonpokemonbadges)
+		Cobblemon Raid Dens 0.11.0+1.21.1 (cobblemonraiddens)
+		Cobblemon: CobbleStats 1.9.2+1.21.1 (cobblestats)
+		Cobblemon:Mega Showdown 1.8.4+1.7.3+1.21.1 (mega_showdown)
+		cobblemon_industries 1.3.2 (cobblemon_industries)
+		cobblemon_poke_labs 1.1.2 (cobblemon_poke_labs)
+		cobblemon_simple_center 1.2.1 (cobblemon_simple_center)
+		CobblemonAlphas 1.4.1 (cobblemonalphas)
+		CobblemonSizeVariation 1.4.0 (cobblemonsizevariation)
+		cobblemore_lib 1.2.10 (cobblemore_lib)
+		Cobblenav 2.3.3 (cobblenav)
+		Cobbleworkers 2.0.4+1.7.0 (cobbleworkers)
+		Cobbreeding 2.2.1 (cobbreeding)
+		Comforts 9.0.5+1.21.1 (comforts)
+		Concurrent Chunk Management Engine 0.3.0+alpha.0.93+1.21.1 (c2me)
+		Concurrent Chunk Management Engine (Base) 0.3.0+alpha.0.93+1.21.1 (c2me_base)
+		Concurrent Chunk Management Engine (Client/Uncap View Distance) 0.3.0+alpha.0.93+1.21.1 (c2me_client_uncapvd)
+		Concurrent Chunk Management Engine (Fixes/Chunk IO/Threading Issues) 0.3.0+alpha.0.93+1.21.1 (c2me_fixes_chunkio_threading_issues)
+		Concurrent Chunk Management Engine (Fixes/General/Threading Issues) 0.3.0+alpha.0.93+1.21.1 (c2me_fixes_general_threading_issues)
+		Concurrent Chunk Management Engine (Fixes/WorldGen/Threading Issues) 0.3.0+alpha.0.93+1.21.1 (c2me_fixes_worldgen_threading_issues)
+		Concurrent Chunk Management Engine (Fixes/WorldGen/Vanilla Bugs) 0.3.0+alpha.0.93+1.21.1 (c2me_fixes_worldgen_vanilla_bugs)
+		Concurrent Chunk Management Engine (No Tick View Distance) 0.3.0+alpha.0.93+1.21.1 (c2me_notickvd)
+		Concurrent Chunk Management Engine (Optimizations/Chunk IO) 0.3.0+alpha.0.93+1.21.1 (c2me_opts_chunkio)
+		Concurrent Chunk Management Engine (Optimizations/Density Function Compiler) 0.3.0+alpha.0.93+1.21.1 (c2me_opts_dfc)
+		Concurrent Chunk Management Engine (Optimizations/General WorldGen) 0.3.0+alpha.0.93+1.21.1 (c2me_opts_worldgen_general)
+		Concurrent Chunk Management Engine (Optimizations/Math) 0.3.0+alpha.0.93+1.21.1 (c2me_opts_math)
+		Concurrent Chunk Management Engine (Optimizations/Memory Allocations) 0.3.0+alpha.0.93+1.21.1 (c2me_opts_allocs)
+		Concurrent Chunk Management Engine (Optimizations/Natives Math) 0.3.0+alpha.0.93+1.21.1 (c2me_opts_natives_math)
+		Concurrent Chunk Management Engine (Optimizations/Scheduling) 0.3.0+alpha.0.93+1.21.1 (c2me_opts_scheduling)
+		Concurrent Chunk Management Engine (Optimizations/Vanilla WorldGen) 0.3.0+alpha.0.93+1.21.1 (c2me_opts_worldgen_vanilla)
+		Concurrent Chunk Management Engine (Rewrites/Chunk IO) 0.3.0+alpha.0.93+1.21.1 (c2me_rewrites_chunkio)
+		Concurrent Chunk Management Engine (Rewrites/Chunk Serializer) 0.3.0+alpha.0.93+1.21.1 (c2me_rewrites_chunk_serializer)
+		Concurrent Chunk Management Engine (Rewrites/Chunk System) 0.3.0+alpha.0.93+1.21.1 (c2me_rewrites_chunk_system)
+		Concurrent Chunk Management Engine (Server Utils) 0.3.0+alpha.0.93+1.21.1 (c2me_server_utils)
+		Concurrent Chunk Management Engine (Threading/Lighting) 0.3.0+alpha.0.93+1.21.1 (c2me_threading_lighting)
+		Create 6.0.10 (create)
+		Create Aeronautics 1.2.1 (aeronautics_bundled)
+		Create Aeronautics 1.2.1 (aeronautics)
+		Create Crafts & Additions 1.5.11 (createaddition)
+		Create Diesel Generators 1.21.1-1.3.12 (createdieselgenerators)
+		Create Offroad 1.2.1 (offroad)
+		Create Ore Excavation 1.6.8 (createoreexcavation)
+		Create Propulsion: Simulated 1.1.4 (createpropulsion)
+		Create Simulated 1.2.1 (simulated)
+		Create: Connected 1.2.0-mc1.21.1 (create_connected)
+		Create: Copycats+ 3.0.4+mc.1.21.1-neoforge (copycats)
+		Create: Interiors 0.6.1 (interiors)
+		Curios API 9.5.1+1.21.1 (curios)
+		Dynamic Trees 1.7.0 (dynamictrees)
+		Dynamic Trees Plus 1.3.2 (dynamictreesplus)
+		Dynamic Trees Terralith 1.3.0 (dtterralith)
+		DynamicTrees for Cobblemon 1.2.0-BETA04 (dtcobblemon)
+		ExpandAbility 12.0.0 (expandability)
+		Explorer's Compass 1.21.1-3.4.0-neoforge (explorerscompass)
+		Ferrite Core 7.0.3 (ferritecore)
+		Flywheel 1.0.6 (flywheel)
+		Forgified Fabric API 0.116.7+2.2.4+1.21.1 (fabric_api)
+		Forgified Fabric API Base 0.4.42+d1308dedd1 (fabric_api_base)
+		Forgified Fabric API Lookup API (v1) 1.6.71+c290471319 (fabric_api_lookup_api_v1)
+		Forgified Fabric Biome API (v1) 13.0.31+1e62d33c19 (fabric_biome_api_v1)
+		Forgified Fabric Block API (v1) 1.1.0+b0c22bb819 (fabric_block_api_v1)
+		Forgified Fabric BlockRenderLayer Registration (v1) 1.1.52+c290471319 (fabric_blockrenderlayer_v1)
+		Forgified Fabric BlockView API (v2) 1.0.11+e9036fd419 (fabric_block_view_api_v2)
+		Forgified Fabric Client Tags 1.1.15+e053909619 (fabric_client_tags_api_v1)
+		Forgified Fabric Command API (v2) 2.2.28+36d727be19 (fabric_command_api_v2)
+		Forgified Fabric Content Registries (v0) 8.0.19+5e0d320019 (fabric_content_registries_v0)
+		Forgified Fabric Convention Tags 2.1.5+7f945d5b19 (fabric_convention_tags_v1)
+		Forgified Fabric Convention Tags (v2) 2.11.1+87e5848019 (fabric_convention_tags_v2)
+		Forgified Fabric Data Attachment API (v1) 1.4.5+26d408aa19 (fabric_data_attachment_api_v1)
+		Forgified Fabric Data Generation API (v1) 20.2.34+a4c3605619 (fabric_data_generation_api_v1)
+		Forgified Fabric Entity Events (v1) 1.8.0+5ede667619 (fabric_entity_events_v1)
+		Forgified Fabric Events Interaction (v0) 0.7.13+86e0887119 (fabric_events_interaction_v0)
+		Forgified Fabric Game Rule API (v1) 1.0.53+36d727be19 (fabric_game_rule_api_v1)
+		Forgified Fabric Game Test API (v1) 2.0.5+29f188ce19 (fabric_gametest_api_v1)
+		Forgified Fabric Item API (v1) 11.2.0+0c57911319 (fabric_item_api_v1)
+		Forgified Fabric Item Group API (v1) 4.1.7+e324903319 (fabric_item_group_api_v1)
+		Forgified Fabric Key Binding API (v1) 1.0.47+62cc7ce119 (fabric_key_binding_api_v1)
+		Forgified Fabric Lifecycle Events (v1) 2.6.0+e40d8add19 (fabric_lifecycle_events_v1)
+		Forgified Fabric Loot API (v2) 3.0.15+a3ee712d19 (fabric_loot_api_v2)
+		Forgified Fabric Loot API (v3) 1.0.3+333dfad919 (fabric_loot_api_v3)
+		Forgified Fabric Message API (v1) 6.0.14+6a754fce19 (fabric_message_api_v1)
+		Forgified Fabric Model Loading API (v1) 2.1.0+6e8f52c719 (fabric_model_loading_api_v1)
+		Forgified Fabric Networking API (v1) 4.3.0+30a980d919 (fabric_networking_api_v1)
+		Forgified Fabric Object Builder API (v1) 15.2.1+cc242efd19 (fabric_object_builder_api_v1)
+		Forgified Fabric Particles (v1) 4.0.2+824f924c19 (fabric_particles_v1)
+		Forgified Fabric Recipe API (v1) 5.0.15+59440bcc19 (fabric_recipe_api_v1)
+		Forgified Fabric Registry Sync (v0) 5.3.1+f9aace1619 (fabric_registry_sync_v0)
+		Forgified Fabric Renderer - Indigo 1.7.1+9125b6dc19 (fabric_renderer_indigo)
+		Forgified Fabric Renderer API (v1) 3.4.1+9125b6dc19 (fabric_renderer_api_v1)
+		Forgified Fabric Rendering (v1) 5.1.0+1a09bd5a19 (fabric_rendering_v1)
+		Forgified Fabric Rendering Data Attachment (v1) 0.3.49+73761d2e19 (fabric_rendering_data_attachment_v1)
+		Forgified Fabric Rendering Fluids (v1) 3.1.6+a51883b219 (fabric_rendering_fluids_v1)
+		Forgified Fabric Resource Conditions API (v1) 4.3.0+5bdd099819 (fabric_resource_conditions_api_v1)
+		Forgified Fabric Resource Loader (v0) 1.3.1+4ea8954419 (fabric_resource_loader_v0)
+		Forgified Fabric Screen API (v1) 2.0.25+4228281319 (fabric_screen_api_v1)
+		Forgified Fabric Screen Handler API (v1) 1.3.90+8dbc56dd19 (fabric_screen_handler_api_v1)
+		Forgified Fabric Sound API (v1) 1.0.23+10b84f8419 (fabric_sound_api_v1)
+		Forgified Fabric Transfer API (v1) 5.4.3+a25cb45619 (fabric_transfer_api_v1)
+		Forgified Fabric Transitive Access Wideners (v1) 6.2.0+6c854b6f19 (fabric_transitive_access_wideners_v1)
+		GeckoLib 4 4.8.4 (geckolib)
+		Gravestone Curios Compatibility 4.0.2 (gravestonecurioscompat)
+		Gravestone Mod 1.21.1-1.0.37 (gravestone)
+		Immersive Lanterns 1.0.6 (immersivelanterns)
+		InControl 1.21-10.2.6 (incontrol)
+		Iron Furnaces 4.3.2 (ironfurnaces)
+		Just Enough Items 19.27.0.340 (jei)
+		Kotlin For Forge 5.11.0 (kotlinforforge)
+		Krypton FNP 0.2.28.1-1.21.1 (krypton_fnp)
+		KumaAPI 21.0.8 (kuma_api)
+		Laser's Fakemon Pack [Cobblemon] 1.5.5 (mr_lasers_fakemonpack)
+		Legendary Monuments 7.0-NeoforgeUNSTABLE (legendarymonuments)
+		Lithium 0.15.3+mc1.21.1 (lithium)
+		Lithostitched 1.7.7 (lithostitched)
+		Lootr 1.21.1-1.11.37.120 (lootr)
+		Lootr & Cobblemon Compatibility 1.21.1-0.0.0.3 (lootrmon)
+		Minecraft 1.21.1 (minecraft)
+		ModernFix 5.27.11+mc1.21.1 (modernfix)
+		More Radical Trainers: SV 1.8 (mr_more_radicaltrainers)
+		MoreCobblemonTweaks 1.3.3 (more_cobblemon_tweaks)
+		MythsAndLegends 1.9.0 (mythsandlegends)
+		Nature's Compass 1.21.1-3.4.0-neoforge (naturescompass)
+		NeoForge 21.1.233 (neoforge)
+		Noisium 2.7.0+mc1.21-1.21.1 (noisium)
+		oωo 0.12.15.5-beta.1+1.21 (owo)
+		Ponder 1.0.82+mc1.21.1 (ponder)
+		Radical Cobblemon Trainers 0.18.1-beta (rctmod)
+		Radical Cobblemon Trainers API 0.15.2-beta (rctapi)
+		Radical Gyms & Structures - RGS 1.21 (rgs)
+		Resourceful Lib 3.0.12 (resourcefullib)
+		Sable 1.2.2 (sable)
+		Sable Companion 1.6.0 (sablecompanion)
+		Safe Pastures 1.1.1+1.21.1 (safepastures_neoforge)
+		ServerCore 1.5.17+1.21.1 (servercore)
+		Simple Voice Chat 1.21.1-2.6.18 (voicechat)
+		SimpleTMs 2.3.3 (simpletms)
+		Sinytra Connector 2.0.0-beta.14+1.21.1 (connector)
+		SkinRestorer 2.7.0+1.21-neoforge (skinrestorer)
+		Sophisticated Backpacks 3.25.49 (sophisticatedbackpacks)
+		Sophisticated Core 1.4.42 (sophisticatedcore)
+		Sophisticated Storage 1.5.52 (sophisticatedstorage)
+		spark 1.10.124 (spark)
+		SpectreLib 0.17.2+1.21 (spectrelib)
+		TAB 5.5.0 (tab)
+		Tectonic 3.0.22 (tectonic)
+		TerraBlender 4.1.0.8 (terrablender)
+		Terralith 2.5.8 (terralith)
+		Trinkets 3.10.0 (trinkets)
+		TxniLib 1.0.24 (txnilib)
+		Veil 4.0.0 (veil)
+		VS Sable Hose Connectors 0.1.6 (vsfluidlink)
+		Waystones 21.1.33 (waystones)
+		zamega 1.7.3 (zamega)
+[13Jun2026 17:51:41.971] [main/INFO] [org.sinytra.connector.service.hacks.ModuleLayerMigrator/]: Successfully made module authlib transformable
+[13Jun2026 17:51:41.972] [main/INFO] [org.sinytra.connector.service.hacks.ModuleLayerMigrator/]: Successfully made module brigadier transformable
+[13Jun2026 17:51:47.347] [main/INFO] [mixin/]: Compatibility level set to JAVA_21
+[13Jun2026 17:51:48.247] [main/INFO] [cpw.mods.modlauncher.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeserver' with arguments [nogui]
+[13Jun2026 17:51:48.560] [main/INFO] [C2ME Modules Manager/]: Initializing com.ishland.c2me.fixes.worldgen.threading_issues.mixin
+[13Jun2026 17:51:48.620] [main/WARN] [mixin/]: Reference map 'kuma_api.refmap.json' for kuma_api.mixins.json could not be read. If this is a development environment you can ignore this message
+[13Jun2026 17:51:48.634] [main/WARN] [mixin/]: Reference map 'geckolib.refmap.json' for geckolib.mixins.json could not be read. If this is a development environment you can ignore this message
+[13Jun2026 17:51:48.637] [main/INFO] [C2ME Modules Manager/]: Initializing com.ishland.c2me.rewrites.chunk_serializer.mixin
+[13Jun2026 17:51:48.639] [main/INFO] [C2ME Modules Manager/]: Disabling com.ishland.c2me.rewrites.chunk_serializer.mixin
+[13Jun2026 17:51:48.645] [main/INFO] [C2ME Modules Manager/]: Initializing com.ishland.c2me.opts.natives_math.mixin
+[13Jun2026 17:51:48.691] [main/WARN] [C2ME Modules Manager/]: Disabling com.ishland.c2me.opts.natives_math.mixin due to incompatible Java version, see debug logs for details
+[13Jun2026 17:51:48.692] [main/INFO] [C2ME Modules Manager/]: Disabling com.ishland.c2me.opts.natives_math.mixin
+[13Jun2026 17:51:48.698] [main/INFO] [C2ME Modules Manager/]: Initializing com.ishland.c2me.fixes.general.threading_issues.mixin
+[13Jun2026 17:51:48.820] [main/INFO] [ModernFix/]: Loaded configuration file for ModernFix 5.27.11+mc1.21.1: 88 options available, 4 override(s) found
+[13Jun2026 17:51:48.822] [main/WARN] [ModernFix/]: Option 'mixin.perf.release_protochunks' overriden (by mods [c2me]) to 'false'
+[13Jun2026 17:51:48.822] [main/WARN] [ModernFix/]: Option 'mixin.bugfix.paper_chunk_patches' overriden (by mods [c2me]) to 'false'
+[13Jun2026 17:51:48.822] [main/WARN] [ModernFix/]: Option 'mixin.perf.cache_strongholds' overriden (by mods [c2me]) to 'false'
+[13Jun2026 17:51:48.822] [main/WARN] [ModernFix/]: Option 'mixin.bugfix.chunk_deadlock' overriden (by mods [c2me]) to 'false'
+[13Jun2026 17:51:48.823] [main/INFO] [ModernFix/]: Applying Nashorn fix
+[13Jun2026 17:51:48.858] [main/WARN] [mixin/]: Reference map 'modernfix.refmap.json' for modernfix-modernfix.mixins.json could not be read. If this is a development environment you can ignore this message
+[13Jun2026 17:51:49.062] [main/INFO] [one.pkg.config.SewliaConfig/]: All configurations saved
+[13Jun2026 17:51:49.072] [main/INFO] [one.pkg.config.SewliaConfig/]: Reloaded configuration: ModConfig
+[13Jun2026 17:51:49.074] [main/INFO] [one.pkg.config.SewliaConfig/]: Successfully initialized configuration manager, loaded 1 configuration classes
+[13Jun2026 17:51:49.079] [main/WARN] [mixin/]: Reference map '' for krypton_fnp.mixins.json could not be read. If this is a development environment you can ignore this message
+[13Jun2026 17:51:49.102] [main/WARN] [mixin/]: Reference map 'veil.refmap.json' for veil.command.mixins.json could not be read. If this is a development environment you can ignore this message
+[13Jun2026 17:51:49.104] [main/WARN] [mixin/]: Reference map 'veil.refmap.json' for veil.debug.mixins.json could not be read. If this is a development environment you can ignore this message
+[13Jun2026 17:51:49.105] [main/WARN] [mixin/]: Reference map 'veil.refmap.json' for veil.dynamicbuffer.mixins.json could not be read. If this is a development environment you can ignore this message
+[13Jun2026 17:51:49.106] [main/WARN] [mixin/]: Reference map 'veil.refmap.json' for veil.fix.mixins.json could not be read. If this is a development environment you can ignore this message
+[13Jun2026 17:51:49.108] [main/WARN] [mixin/]: Reference map 'veil.refmap.json' for veil.framebuffer.mixins.json could not be read. If this is a development environment you can ignore this message
+[13Jun2026 17:51:49.109] [main/WARN] [mixin/]: Reference map 'veil.refmap.json' for veil.necromancer.mixins.json could not be read. If this is a development environment you can ignore this message
+[13Jun2026 17:51:49.111] [main/WARN] [mixin/]: Reference map 'veil.refmap.json' for veil.network.mixins.json could not be read. If this is a development environment you can ignore this message
+[13Jun2026 17:51:49.112] [main/WARN] [mixin/]: Reference map 'veil.refmap.json' for veil.performance.mixins.json could not be read. If this is a development environment you can ignore this message
+[13Jun2026 17:51:49.113] [main/WARN] [mixin/]: Reference map 'veil.refmap.json' for veil.perspective.mixins.json could not be read. If this is a development environment you can ignore this message
+[13Jun2026 17:51:49.114] [main/WARN] [mixin/]: Reference map 'veil.refmap.json' for veil.pipeline.mixins.json could not be read. If this is a development environment you can ignore this message
+[13Jun2026 17:51:49.115] [main/WARN] [mixin/]: Reference map 'veil.refmap.json' for veil.quasar.mixins.json could not be read. If this is a development environment you can ignore this message
+[13Jun2026 17:51:49.116] [main/WARN] [mixin/]: Reference map 'veil.refmap.json' for veil.registry.mixins.json could not be read. If this is a development environment you can ignore this message
+[13Jun2026 17:51:49.118] [main/WARN] [mixin/]: Reference map 'veil.refmap.json' for veil.rendertype.mixins.json could not be read. If this is a development environment you can ignore this message
+[13Jun2026 17:51:49.121] [main/WARN] [mixin/]: Reference map 'veil.refmap.json' for veil.resource.mixins.json could not be read. If this is a development environment you can ignore this message
+[13Jun2026 17:51:49.124] [main/WARN] [mixin/]: Reference map 'veil.refmap.json' for veil.scheduler.mixins.json could not be read. If this is a development environment you can ignore this message
+[13Jun2026 17:51:49.126] [main/WARN] [mixin/]: Reference map 'veil.refmap.json' for veil.shader.mixins.json could not be read. If this is a development environment you can ignore this message
+[13Jun2026 17:51:49.129] [main/WARN] [mixin/]: Reference map 'veil.refmap.json' for veil.neoforge.mixins.json could not be read. If this is a development environment you can ignore this message
+[13Jun2026 17:51:49.129] [main/INFO] [C2ME Modules Manager/]: Initializing com.ishland.c2me.opts.math.mixin
+[13Jun2026 17:51:49.135] [main/WARN] [mixin/]: Reference map 'simulated.refmap.json' for simulated.mixins.json could not be read. If this is a development environment you can ignore this message
+[13Jun2026 17:51:49.139] [main/WARN] [mixin/]: Reference map 'createdieselgenerators.refmap.json' for createdieselgenerators.mixins.json could not be read. If this is a development environment you can ignore this message
+[13Jun2026 17:51:49.141] [main/WARN] [mixin/]: Reference map 'balm.refmap.json' for balm.mixins.json could not be read. If this is a development environment you can ignore this message
+[13Jun2026 17:51:49.149] [main/WARN] [mixin/]: Reference map 'carryon.refmap.json' for carryon.mixins.json could not be read. If this is a development environment you can ignore this message
+[13Jun2026 17:51:49.154] [main/INFO] [C2ME Modules Manager/]: Initializing com.ishland.c2me.base.mixin
+[13Jun2026 17:51:49.256] [main/INFO] [C2ME Config System/]: Global Executor Parallelism: 4 configured, 4 evaluated, 4 default evaluated
+[13Jun2026 17:51:49.273] [main/INFO] [C2ME Modules Manager/]: Initializing com.ishland.c2me.fixes.worldgen.vanilla_bugs.mixin
+[13Jun2026 17:51:49.287] [main/WARN] [mixin/]: Reference map 'create_connected.refmap.json' for create_connected.mixins.json could not be read. If this is a development environment you can ignore this message
+[13Jun2026 17:51:49.294] [main/INFO] [C2ME Modules Manager/]: Initializing com.ishland.c2me.fixes.chunkio.threading_issues.mixin
+[13Jun2026 17:51:49.298] [main/INFO] [C2ME Modules Manager/]: Initializing com.ishland.c2me.client.uncapvd.mixin
+[13Jun2026 17:51:49.399] [main/INFO] [C2ME Modules Manager/]: Initializing com.ishland.c2me.opts.dfc.mixin
+[13Jun2026 17:51:49.400] [main/INFO] [C2ME Modules Manager/]: Disabling com.ishland.c2me.opts.dfc.mixin
+[13Jun2026 17:51:49.405] [main/WARN] [mixin/]: Reference map 'curios.refmap.json' for curios.neoforge.mixins.json could not be read. If this is a development environment you can ignore this message
+[13Jun2026 17:51:49.407] [main/WARN] [mixin/]: Reference map 'curios.refmap.json' for curios.mixins.json could not be read. If this is a development environment you can ignore this message
+[13Jun2026 17:51:49.417] [main/WARN] [mixin/]: Reference map '' for cobblestats.mixins.json could not be read. If this is a development environment you can ignore this message
+[13Jun2026 17:51:49.421] [main/WARN] [mixin/]: Reference map 'mixins.safepastures.refmap.json' for safepastures.mixins.json could not be read. If this is a development environment you can ignore this message
+[13Jun2026 17:51:49.441] [main/WARN] [mixin/]: Reference map '' for accessories-common.mixins.json could not be read. If this is a development environment you can ignore this message
+[13Jun2026 17:51:49.446] [main/WARN] [mixin/]: Reference map '' for accessories-forge.mixins.json could not be read. If this is a development environment you can ignore this message
+[13Jun2026 17:51:49.459] [main/WARN] [mixin/]: Reference map '' for mixins.immersivelanterns.json could not be read. If this is a development environment you can ignore this message
+[13Jun2026 17:51:49.466] [main/INFO] [C2ME Modules Manager/]: Initializing com.ishland.c2me.rewrites.chunkio.mixin
+[13Jun2026 17:51:49.473] [main/WARN] [mixin/]: Reference map 'dynamictrees.refmap.json' for dynamictrees.mixins.json could not be read. If this is a development environment you can ignore this message
+[13Jun2026 17:51:49.475] [main/WARN] [mixin/]: Reference map '${mod_id}.refmap.json' for dtcobblemon.mixins.json could not be read. If this is a development environment you can ignore this message
+[13Jun2026 17:51:49.477] [main/INFO] [C2ME Modules Manager/]: Initializing com.ishland.c2me.opts.allocs.mixin
+[13Jun2026 17:51:49.483] [main/WARN] [mixin/]: Reference map 'cobbledgacha.refmap.json' for cobbledgacha.mixins.json could not be read. If this is a development environment you can ignore this message
+[13Jun2026 17:51:49.486] [main/INFO] [C2ME Modules Manager/]: Initializing com.ishland.c2me.threading.lighting.mixin
+[13Jun2026 17:51:49.544] [main/INFO] [LithiumConfig/]: Option 'mixin.experimental.entity.block_caching.suffocation' requires 'mixin.util.block_tracking=true' but found 'false'. Setting 'mixin.experimental.entity.block_caching.suffocation=false'.
+[13Jun2026 17:51:49.544] [main/INFO] [LithiumConfig/]: Option 'mixin.experimental.entity.block_caching.block_support' requires 'mixin.util.block_tracking=true' but found 'false'. Setting 'mixin.experimental.entity.block_caching.block_support=false'.
+[13Jun2026 17:51:49.544] [main/INFO] [LithiumConfig/]: Option 'mixin.experimental.entity.block_caching.block_touching' requires 'mixin.util.block_tracking=true' but found 'false'. Setting 'mixin.experimental.entity.block_caching.block_touching=false'.
+[13Jun2026 17:51:49.544] [main/INFO] [LithiumConfig/]: Option 'mixin.experimental.entity.block_caching' requires 'mixin.util.block_tracking=true' but found 'false'. Setting 'mixin.experimental.entity.block_caching=false'.
+[13Jun2026 17:51:49.545] [main/INFO] [Lithium/]: Loaded configuration file for Lithium: 148 options available, 4 override(s) found
+[13Jun2026 17:51:49.557] [main/WARN] [mixin/]: Reference map 'aeronautics.refmap.json' for aeronautics.mixins.json could not be read. If this is a development environment you can ignore this message
+[13Jun2026 17:51:49.564] [main/WARN] [mixin/]: Reference map 'waystones.refmap.json' for waystones.mixins.json could not be read. If this is a development environment you can ignore this message
+[13Jun2026 17:51:49.572] [main/WARN] [mixin/]: Reference map 'comforts.refmap.json' for comforts.mixins.json could not be read. If this is a development environment you can ignore this message
+[13Jun2026 17:51:49.585] [main/INFO] [C2ME Modules Manager/]: Initializing com.ishland.c2me.rewrites.chunksystem.mixin
+[13Jun2026 17:51:49.595] [main/INFO] [C2ME Modules Manager/]: Initializing com.ishland.c2me.opts.worldgen.vanilla.mixin
+[13Jun2026 17:51:49.599] [main/INFO] [C2ME Modules Manager/]: Initializing com.ishland.c2me.opts.scheduling.mixin
+[13Jun2026 17:51:49.606] [main/WARN] [mixin/]: Reference map 'offroad.refmap.json' for offroad.mixins.json could not be read. If this is a development environment you can ignore this message
+[13Jun2026 17:51:49.612] [main/WARN] [mixin/]: Reference map 'terrablender.refmap.json' for terrablender.mixins.json could not be read. If this is a development environment you can ignore this message
+[13Jun2026 17:51:49.614] [main/WARN] [mixin/]: Reference map 'terrablender.refmap.json' for terrablender_neoforge.mixins.json could not be read. If this is a development environment you can ignore this message
+[13Jun2026 17:51:49.615] [main/INFO] [C2ME Modules Manager/]: Initializing com.ishland.c2me.server.utils.mixin
+[13Jun2026 17:51:49.635] [main/WARN] [mixin/]: Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message
+[13Jun2026 17:51:49.650] [main/INFO] [dev.ryanhcode.sable.mixin.AbstractSableMixinPlugin/]: Using Vanilla renderer mixins
+[13Jun2026 17:51:49.652] [main/INFO] [dev.ryanhcode.sable.mixin.AbstractSableMixinPlugin/]: Using Vanilla renderer mixins
+[13Jun2026 17:51:49.658] [main/WARN] [mixin/]: Reference map 'createpropulsion.refmap.json' for createpropulsion.mixins.json could not be read. If this is a development environment you can ignore this message
+[13Jun2026 17:51:49.661] [main/INFO] [C2ME Modules Manager/]: Initializing com.ishland.c2me.notickvd.mixin
+[13Jun2026 17:51:49.696] [main/INFO] [C2ME Modules Manager/]: Initializing com.ishland.c2me.opts.worldgen.general.mixin
+[13Jun2026 17:51:49.701] [main/INFO] [C2ME Modules Manager/]: Initializing com.ishland.c2me.opts.chunkio.mixin
+[13Jun2026 17:51:49.737] [main/WARN] [mixin/]: Reference map '${refmap_target}refmap.json' for ferritecore.predicates.mixin.json could not be read. If this is a development environment you can ignore this message
+[13Jun2026 17:51:49.740] [main/WARN] [mixin/]: Reference map '${refmap_target}refmap.json' for ferritecore.fastmap.mixin.json could not be read. If this is a development environment you can ignore this message
+[13Jun2026 17:51:49.743] [main/WARN] [mixin/]: Reference map '${refmap_target}refmap.json' for ferritecore.mrl.mixin.json could not be read. If this is a development environment you can ignore this message
+[13Jun2026 17:51:49.747] [main/WARN] [mixin/]: Reference map '${refmap_target}refmap.json' for ferritecore.dedupmultipart.mixin.json could not be read. If this is a development environment you can ignore this message
+[13Jun2026 17:51:49.750] [main/WARN] [mixin/]: Reference map '${refmap_target}refmap.json' for ferritecore.blockstatecache.mixin.json could not be read. If this is a development environment you can ignore this message
+[13Jun2026 17:51:49.753] [main/WARN] [mixin/]: Reference map '${refmap_target}refmap.json' for ferritecore.dedupbakedquad.mixin.json could not be read. If this is a development environment you can ignore this message
+[13Jun2026 17:51:49.756] [main/WARN] [mixin/]: Reference map '${refmap_target}refmap.json' for ferritecore.threaddetec.mixin.json could not be read. If this is a development environment you can ignore this message
+[13Jun2026 17:51:49.759] [main/WARN] [mixin/]: Reference map '${refmap_target}refmap.json' for ferritecore.modelsides.mixin.json could not be read. If this is a development environment you can ignore this message
+[13Jun2026 17:51:49.762] [main/WARN] [mixin/]: Reference map '${refmap_target}refmap.json' for ferritecore.datacomponents.mixin.json could not be read. If this is a development environment you can ignore this message
+[13Jun2026 17:51:49.764] [main/WARN] [mixin/]: Reference map '${refmap_target}refmap.json' for ferritecore.accessors.mixin.json could not be read. If this is a development environment you can ignore this message
+[13Jun2026 17:51:49.776] [main/WARN] [mixin/]: Reference map 'skinrestorer.refmap.json' for skinrestorer.mixins.json could not be read. If this is a development environment you can ignore this message
+[13Jun2026 17:51:49.797] [main/WARN] [mixin/]: Reference map '' for adapter.init.mixins.json could not be read. If this is a development environment you can ignore this message
+[13Jun2026 17:51:51.019] [main/INFO] [KryptonFNP MixinBootstrap/]: Mixin one.pkg.kfnp.mixin.network.experimental.RconClientMixin disabled
+[13Jun2026 17:51:51.020] [main/INFO] [KryptonFNP MixinBootstrap/]: Mixin one.pkg.kfnp.mixin.network.microopt.ServerEntityMixin enabled
+[13Jun2026 17:51:51.021] [main/INFO] [KryptonFNP MixinBootstrap/]: Mixin one.pkg.kfnp.mixin.network.microopt.Utf8StringMixin enabled
+[13Jun2026 17:51:51.021] [main/INFO] [KryptonFNP MixinBootstrap/]: Mixin one.pkg.kfnp.mixin.network.microopt.VarIntMixin enabled
+[13Jun2026 17:51:51.022] [main/INFO] [KryptonFNP MixinBootstrap/]: Mixin one.pkg.kfnp.mixin.network.microopt.VarLongMixin enabled
+[13Jun2026 17:51:51.022] [main/INFO] [KryptonFNP MixinBootstrap/]: Mixin one.pkg.kfnp.mixin.network.pipeline.LegacyQueryHandlerMixin enabled
+[13Jun2026 17:51:51.023] [main/INFO] [KryptonFNP MixinBootstrap/]: Mixin one.pkg.kfnp.mixin.network.pipeline.Varint21FrameDecoderMixin enabled
+[13Jun2026 17:51:51.024] [main/INFO] [KryptonFNP MixinBootstrap/]: Mixin one.pkg.kfnp.mixin.network.pipeline.compression.ConnectionMixin enabled
+[13Jun2026 17:51:51.025] [main/INFO] [KryptonFNP MixinBootstrap/]: Mixin one.pkg.kfnp.mixin.network.pipeline.encryption.ConnectionMixin enabled
+[13Jun2026 17:51:51.025] [main/INFO] [KryptonFNP MixinBootstrap/]: Mixin one.pkg.kfnp.mixin.network.pipeline.encryption.ServerLoginPacketListenerImplMixin enabled
+[13Jun2026 17:51:51.026] [main/INFO] [KryptonFNP MixinBootstrap/]: Mixin one.pkg.kfnp.mixin.network.pipeline.prepender.ConnectionMixin enabled
+[13Jun2026 17:51:51.027] [main/INFO] [KryptonFNP MixinBootstrap/]: Mixin one.pkg.kfnp.mixin.network.thread.ServerLoginPacketListenerImplMixin enabled
+[13Jun2026 17:51:51.897] [main/WARN] [mixin/]: Error loading class: me/jellysquid/mods/lithium/common/ai/pathing/PathNodeDefaults (java.lang.ClassNotFoundException: me.jellysquid.mods.lithium.common.ai.pathing.PathNodeDefaults)
+[13Jun2026 17:51:52.081] [main/WARN] [mixin/]: Error loading class: net/minecraft/client/OptionInstance (java.lang.ClassNotFoundException: net.minecraft.client.OptionInstance)
+[13Jun2026 17:51:52.082] [main/WARN] [mixin/]: @Mixin target net.minecraft.client.OptionInstance was not found c2me-client-uncapvd.mixins.json:ISimpleOption from mod c2me_client_uncapvd
+[13Jun2026 17:51:52.095] [main/ERROR] [net.neoforged.fml.common.asm.RuntimeDistCleaner/DISTXFORM]: Attempted to load class net/minecraft/client/Options for invalid dist DEDICATED_SERVER
+[13Jun2026 17:51:52.098] [main/WARN] [mixin/]: Error loading class: net/minecraft/client/Options (java.lang.RuntimeException: Attempted to load class net/minecraft/client/Options for invalid dist DEDICATED_SERVER)
+[13Jun2026 17:51:52.098] [main/WARN] [mixin/]: @Mixin target net.minecraft.client.Options was not found c2me-client-uncapvd.mixins.json:MixinGameOptions from mod c2me_client_uncapvd
+[13Jun2026 17:51:52.103] [main/WARN] [mixin/]: Error loading class: me/jellysquid/mods/sodium/client/gui/SodiumGameOptionPages (java.lang.ClassNotFoundException: me.jellysquid.mods.sodium.client.gui.SodiumGameOptionPages)
+[13Jun2026 17:51:52.117] [main/WARN] [mixin/]: Error loading class: net/caffeinemc/sodium/config/user/UserConfigCategories (java.lang.ClassNotFoundException: net.caffeinemc.sodium.config.user.UserConfigCategories)
+[13Jun2026 17:51:52.121] [main/WARN] [mixin/]: Error loading class: net/caffeinemc/mods/sodium/client/gui/SodiumGameOptionPages (java.lang.ClassNotFoundException: net.caffeinemc.mods.sodium.client.gui.SodiumGameOptionPages)
+[13Jun2026 17:51:52.127] [main/WARN] [mixin/]: Error loading class: net/vulkanmod/config/option/Options (java.lang.ClassNotFoundException: net.vulkanmod.config.option.Options)
+[13Jun2026 17:51:52.430] [main/ERROR] [net.neoforged.fml.common.asm.RuntimeDistCleaner/DISTXFORM]: Attempted to load class net/minecraft/client/sounds/SoundEngine for invalid dist DEDICATED_SERVER
+[13Jun2026 17:51:52.432] [main/WARN] [mixin/]: Error loading class: net/minecraft/client/sounds/SoundEngine (java.lang.RuntimeException: Attempted to load class net/minecraft/client/sounds/SoundEngine for invalid dist DEDICATED_SERVER)
+[13Jun2026 17:51:52.432] [main/WARN] [mixin/]: @Mixin target net.minecraft.client.sounds.SoundEngine was not found mixins.cobblemon-neoforge.json:NeoforgeSoundEngineMixin from mod cobblemon
+[13Jun2026 17:51:52.497] [main/WARN] [mixin/]: Error loading class: com/mojang/blaze3d/audio/Channel (java.lang.ClassNotFoundException: com.mojang.blaze3d.audio.Channel)
+[13Jun2026 17:51:52.497] [main/WARN] [mixin/]: @Mixin target com.mojang.blaze3d.audio.Channel was not found mixins.cobblemon-common.json:ChannelMixin from mod cobblemon
+[13Jun2026 17:51:52.636] [main/WARN] [mixin/]: Error loading class: juuxel/adorn/block/variant/BlockVariantSets (java.lang.ClassNotFoundException: juuxel.adorn.block.variant.BlockVariantSets)
+[13Jun2026 17:51:52.636] [main/WARN] [mixin/]: @Mixin target juuxel.adorn.block.variant.BlockVariantSets was not found mixins.cobblemon-common.json:invoker.AdornRegisterInvoker from mod cobblemon
+[13Jun2026 17:51:53.175] [main/WARN] [mixin/]: Error loading class: ca/spottedleaf/starlight/common/thread/SchedulingUtil (java.lang.ClassNotFoundException: ca.spottedleaf.starlight.common.thread.SchedulingUtil)
+[13Jun2026 17:51:53.290] [main/WARN] [mixin/]: Error loading class: me/jellysquid/mods/lithium/common/ai/pathing/PathNodeDefaults (java.lang.ClassNotFoundException: me.jellysquid.mods.lithium.common.ai.pathing.PathNodeDefaults)
+[13Jun2026 17:51:53.396] [main/ERROR] [net.neoforged.fml.common.asm.RuntimeDistCleaner/DISTXFORM]: Attempted to load class net/minecraft/client/renderer/entity/ItemRenderer for invalid dist DEDICATED_SERVER
+[13Jun2026 17:51:53.402] [main/WARN] [mixin/]: Error loading class: net/minecraft/client/renderer/entity/ItemRenderer (java.lang.RuntimeException: Attempted to load class net/minecraft/client/renderer/entity/ItemRenderer for invalid dist DEDICATED_SERVER)
+[13Jun2026 17:51:53.402] [main/WARN] [mixin/]: @Mixin target net.minecraft.client.renderer.entity.ItemRenderer was not found rctmod.neoforge.mixins.json:client.ItemRendererMixin from mod rctmod
+[13Jun2026 17:51:53.597] [main/INFO] [Lithium/]: Force-disabling mixin 'entity.collisions.unpushable_cramming.EntityMixin' as rule 'mixin.entity.collisions.unpushable_cramming' (added by mods [sable]) disables it and children
+[13Jun2026 17:51:53.598] [main/INFO] [Lithium/]: Force-disabling mixin 'entity.collisions.unpushable_cramming.EntitySectionMixin' as rule 'mixin.entity.collisions.unpushable_cramming' (added by mods [sable]) disables it and children
+[13Jun2026 17:51:53.599] [main/INFO] [Lithium/]: Force-disabling mixin 'entity.collisions.unpushable_cramming.EntitySelectorMixin' as rule 'mixin.entity.collisions.unpushable_cramming' (added by mods [sable]) disables it and children
+[13Jun2026 17:51:53.599] [main/INFO] [Lithium/]: Force-disabling mixin 'entity.collisions.unpushable_cramming.LivingEntityMixin' as rule 'mixin.entity.collisions.unpushable_cramming' (added by mods [sable]) disables it and children
+[13Jun2026 17:51:53.659] [main/INFO] [Lithium/]: Force-disabling mixin 'world.chunk_access.ChunkHolderMixin' as rule 'mixin.world.chunk_access' (added by mods [sable]) disables it and children
+[13Jun2026 17:51:53.660] [main/INFO] [Lithium/]: Force-disabling mixin 'world.chunk_access.GenerationChunkHolderAccessor' as rule 'mixin.world.chunk_access' (added by mods [sable]) disables it and children
+[13Jun2026 17:51:53.660] [main/INFO] [Lithium/]: Force-disabling mixin 'world.chunk_access.LevelMixin' as rule 'mixin.world.chunk_access' (added by mods [sable]) disables it and children
+[13Jun2026 17:51:53.663] [main/INFO] [Lithium/]: Force-disabling mixin 'world.chunk_access.ServerChunkCacheMixin' as rule 'mixin.world.chunk_access' (added by mods [sable]) disables it and children
+[13Jun2026 17:51:53.663] [main/INFO] [Lithium/]: Force-disabling mixin 'world.chunk_ticking.spread_ice.BiomeMixin' as rule 'mixin.world.chunk_ticking' (added by mods [sable]) disables it and children
+[13Jun2026 17:51:53.672] [main/INFO] [Lithium/]: Force-disabling mixin 'world.tick_scheduler.LevelChunkTicksMixin' as rule 'mixin.world.tick_scheduler' (added by mods [sable]) disables it and children
+[13Jun2026 17:51:54.374] [main/ERROR] [net.neoforged.fml.common.asm.RuntimeDistCleaner/DISTXFORM]: Attempted to load class net/minecraft/client/multiplayer/ClientLevel for invalid dist DEDICATED_SERVER
+[13Jun2026 17:51:54.376] [main/WARN] [mixin/]: Error loading class: net/minecraft/client/multiplayer/ClientLevel (java.lang.RuntimeException: Attempted to load class net/minecraft/client/multiplayer/ClientLevel for invalid dist DEDICATED_SERVER)
+[13Jun2026 17:51:54.443] [main/ERROR] [net.neoforged.fml.common.asm.RuntimeDistCleaner/DISTXFORM]: Attempted to load class net/minecraft/client/multiplayer/ClientLevel for invalid dist DEDICATED_SERVER
+[13Jun2026 17:51:54.445] [main/WARN] [mixin/]: Error loading class: net/minecraft/client/multiplayer/ClientLevel (java.lang.RuntimeException: Attempted to load class net/minecraft/client/multiplayer/ClientLevel for invalid dist DEDICATED_SERVER)
+[13Jun2026 17:51:54.469] [main/ERROR] [net.neoforged.fml.common.asm.RuntimeDistCleaner/DISTXFORM]: Attempted to load class net/minecraft/client/multiplayer/ClientLevel for invalid dist DEDICATED_SERVER
+[13Jun2026 17:51:54.472] [main/WARN] [mixin/]: Error loading class: net/minecraft/client/multiplayer/ClientLevel (java.lang.RuntimeException: Attempted to load class net/minecraft/client/multiplayer/ClientLevel for invalid dist DEDICATED_SERVER)
+[13Jun2026 17:51:55.208] [main/ERROR] [net.neoforged.fml.common.asm.RuntimeDistCleaner/DISTXFORM]: Attempted to load class net/minecraft/client/gui/screens/Screen for invalid dist DEDICATED_SERVER
+[13Jun2026 17:51:55.210] [main/WARN] [mixin/]: Error loading class: net/minecraft/client/gui/screens/Screen (java.lang.RuntimeException: Attempted to load class net/minecraft/client/gui/screens/Screen for invalid dist DEDICATED_SERVER)
+[13Jun2026 17:51:55.825] [main/WARN] [mixin/]: Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org.jetbrains.annotations.ApiStatus$ScheduledForRemoval)
+[13Jun2026 17:51:55.890] [main/ERROR] [net.neoforged.fml.common.asm.RuntimeDistCleaner/DISTXFORM]: Attempted to load class net/minecraft/client/multiplayer/ClientLevel for invalid dist DEDICATED_SERVER
+[13Jun2026 17:51:55.892] [main/WARN] [mixin/]: Error loading class: net/minecraft/client/multiplayer/ClientLevel (java.lang.RuntimeException: Attempted to load class net/minecraft/client/multiplayer/ClientLevel for invalid dist DEDICATED_SERVER)
+[13Jun2026 17:51:55.897] [main/ERROR] [net.neoforged.fml.common.asm.RuntimeDistCleaner/DISTXFORM]: Attempted to load class net/minecraft/client/multiplayer/ClientLevel for invalid dist DEDICATED_SERVER
+[13Jun2026 17:51:55.901] [main/WARN] [mixin/]: Error loading class: net/minecraft/client/multiplayer/ClientLevel (java.lang.RuntimeException: Attempted to load class net/minecraft/client/multiplayer/ClientLevel for invalid dist DEDICATED_SERVER)
+[13Jun2026 17:51:55.955] [main/ERROR] [net.neoforged.fml.common.asm.RuntimeDistCleaner/DISTXFORM]: Attempted to load class net/minecraft/client/multiplayer/ClientLevel for invalid dist DEDICATED_SERVER
+[13Jun2026 17:51:55.958] [main/WARN] [mixin/]: Error loading class: net/minecraft/client/multiplayer/ClientLevel (java.lang.RuntimeException: Attempted to load class net/minecraft/client/multiplayer/ClientLevel for invalid dist DEDICATED_SERVER)
+[13Jun2026 17:51:55.971] [main/ERROR] [net.neoforged.fml.common.asm.RuntimeDistCleaner/DISTXFORM]: Attempted to load class net/minecraft/client/multiplayer/ClientLevel for invalid dist DEDICATED_SERVER
+[13Jun2026 17:51:55.973] [main/WARN] [mixin/]: Error loading class: net/minecraft/client/multiplayer/ClientLevel (java.lang.RuntimeException: Attempted to load class net/minecraft/client/multiplayer/ClientLevel for invalid dist DEDICATED_SERVER)
+[13Jun2026 17:51:56.019] [main/ERROR] [net.neoforged.fml.common.asm.RuntimeDistCleaner/DISTXFORM]: Attempted to load class net/minecraft/client/multiplayer/ClientLevel for invalid dist DEDICATED_SERVER
+[13Jun2026 17:51:56.020] [main/WARN] [mixin/]: Error loading class: net/minecraft/client/multiplayer/ClientLevel (java.lang.RuntimeException: Attempted to load class net/minecraft/client/multiplayer/ClientLevel for invalid dist DEDICATED_SERVER)
+[13Jun2026 17:51:56.025] [main/ERROR] [net.neoforged.fml.common.asm.RuntimeDistCleaner/DISTXFORM]: Attempted to load class net/minecraft/client/multiplayer/ClientLevel for invalid dist DEDICATED_SERVER
+[13Jun2026 17:51:56.026] [main/WARN] [mixin/]: Error loading class: net/minecraft/client/multiplayer/ClientLevel (java.lang.RuntimeException: Attempted to load class net/minecraft/client/multiplayer/ClientLevel for invalid dist DEDICATED_SERVER)
+[13Jun2026 17:51:56.599] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.3).
+[13Jun2026 17:51:58.757] [main/INFO] [net.minecraft.server.Bootstrap/]: ModernFix reached bootstrap stage (30.74 s after launch)
+[13Jun2026 17:52:05.046] [main/WARN] [mixin/]: Method overwrite conflict for hasNamedArmorStandWithinDistance in legendarymonuments.mixins.json:HoopaPyramidMixin from mod legendarymonuments, previously written by github.jorgaomc.mixin.LugiaTempleMixin. Skipping method.
+[13Jun2026 17:52:05.063] [main/WARN] [mixin/]: Method overwrite conflict for executeFunction in legendarymonuments.mixins.json:HoopaPyramidMixin from mod legendarymonuments, previously written by github.jorgaomc.mixin.LugiaTempleMixin. Skipping method.
+[13Jun2026 17:52:06.528] [main/ERROR] [net.neoforged.fml.common.asm.RuntimeDistCleaner/DISTXFORM]: Attempted to load class net/minecraft/client/multiplayer/ClientLevel for invalid dist DEDICATED_SERVER
+[13Jun2026 17:52:06.529] [main/WARN] [mixin/]: Error loading class: net/minecraft/client/multiplayer/ClientLevel (java.lang.RuntimeException: Attempted to load class net/minecraft/client/multiplayer/ClientLevel for invalid dist DEDICATED_SERVER)
+[13Jun2026 17:52:06.571] [main/ERROR] [net.neoforged.fml.common.asm.RuntimeDistCleaner/DISTXFORM]: Attempted to load class net/minecraft/client/multiplayer/ClientLevel for invalid dist DEDICATED_SERVER
+[13Jun2026 17:52:06.573] [main/WARN] [mixin/]: Error loading class: net/minecraft/client/multiplayer/ClientLevel (java.lang.RuntimeException: Attempted to load class net/minecraft/client/multiplayer/ClientLevel for invalid dist DEDICATED_SERVER)
+[13Jun2026 17:52:06.620] [main/ERROR] [net.neoforged.fml.common.asm.RuntimeDistCleaner/DISTXFORM]: Attempted to load class net/minecraft/client/multiplayer/ClientLevel for invalid dist DEDICATED_SERVER
+[13Jun2026 17:52:06.622] [main/WARN] [mixin/]: Error loading class: net/minecraft/client/multiplayer/ClientLevel (java.lang.RuntimeException: Attempted to load class net/minecraft/client/multiplayer/ClientLevel for invalid dist DEDICATED_SERVER)
+[13Jun2026 17:52:11.342] [main/WARN] [mixin/]: Method overwrite conflict for getTemperature in lithium.mixins.json:world.temperature_cache.BiomeMixin from mod lithium, previously written by org.embeddedt.modernfix.common.mixin.perf.remove_biome_temperature_cache.BiomeMixin. Skipping method.
+[13Jun2026 17:52:17.097] [main/WARN] [mixin/]: @Inject(@At("INVOKE")) Shift.BY=2 on dtcobblemon.mixins.json:BeeEntityMixin from mod dtcobblemon::handler$bnm000$dtcobblemon$injectCustomGrowth exceeds the maximum allowed value: 0. Increase the value of maxShiftBy to suppress this warning.
+[13Jun2026 17:52:22.690] [main/INFO] [net.minecraft.server.Bootstrap/]: Vanilla bootstrap took 23924 milliseconds
+[13Jun2026 17:52:22.723] [main/INFO] [legendarymonuments/]: Initializing Legendary Monuments mod!
+[13Jun2026 17:52:22.728] [main/INFO] [legendarymonuments/]: Registering mod entities for legendarymonuments
+[13Jun2026 17:52:22.744] [main/INFO] [legendarymonuments/]: Registered alternative Distortion World chunk generator
+[13Jun2026 17:52:22.745] [main/INFO] [legendarymonuments/]: Registering Distortion World dimension
+[13Jun2026 17:52:22.746] [main/INFO] [legendarymonuments/]: Registering Hall of Origin void dimension
+[13Jun2026 17:52:22.751] [main/INFO] [legendarymonuments/]: Registered Azure Flute teleporter callbacks
+[13Jun2026 17:52:22.880] [main/INFO] [legendarymonuments/]: Registered server locate request handler
+[13Jun2026 17:52:22.883] [main/INFO] [legendarymonuments/]: Registering screen handlers for legendarymonuments
+[13Jun2026 17:52:22.885] [main/INFO] [legendarymonuments/]: Registering structures for map discovery
+[13Jun2026 17:52:22.890] [main/INFO] [legendarymonuments/]: Registering Southern Island structure for map discovery
+[13Jun2026 17:52:24.103] [main/INFO] [legendarymonuments/]: Created structure tag: TagKey[minecraft:worldgen/structure / legendarymonuments:southern_island]
+[13Jun2026 17:52:24.105] [main/INFO] [legendarymonuments/]: Southern Island structure ID: legendarymonuments:southern_island
+[13Jun2026 17:52:24.107] [main/INFO] [legendarymonuments/]: Structure registry key: ResourceKey[minecraft:worldgen/structure / legendarymonuments:southern_island]
+[13Jun2026 17:52:24.116] [main/INFO] [legendarymonuments/]: Registering Villagers for legendarymonuments
+[13Jun2026 17:52:24.646] [main/INFO] [legendarymonuments/]: Registered data component types for Legendary Monuments
+[13Jun2026 17:52:24.657] [main/INFO] [legendarymonuments/]: Registered Distortion Sign Block Entities
+[13Jun2026 17:52:24.669] [main/INFO] [legendarymonuments/]: Registering Block Entities for legendarymonuments
+[13Jun2026 17:52:24.669] [main/INFO] [legendarymonuments/]: Registered Pedestal Block Entities
+[13Jun2026 17:52:24.669] [main/INFO] [legendarymonuments/]: Registered Legendary Pokemon Pedestal Block Entities
+[13Jun2026 17:52:24.669] [main/INFO] [legendarymonuments/]: Registered Latias Pedestal Block Entity
+[13Jun2026 17:52:24.670] [main/INFO] [legendarymonuments/]: Registered Eternatus Cocoon Block Entity
+[13Jun2026 17:52:24.670] [main/INFO] [legendarymonuments/]: Registered Meltan Box Block Entity
+[13Jun2026 17:52:24.670] [main/INFO] [legendarymonuments/]: Registered Dual Pedestal Block Entities
+[13Jun2026 17:52:24.702] [main/INFO] [legendarymonuments/]: Registered Dream String drop handler
+[13Jun2026 17:52:24.704] [main/INFO] [legendarymonuments/]: Registered Sacred Ash drop handler
+[13Jun2026 17:52:24.707] [main/INFO] [legendarymonuments/]: Registered Arceus event handler (faint/capture -> teleport from Hall of Origin)
+[13Jun2026 17:52:24.716] [main/INFO] [legendarymonuments/]: Registering world generation features...
+[13Jun2026 17:52:24.718] [main/INFO] [legendarymonuments/]: Registered footprint feature
+[13Jun2026 17:52:24.719] [main/INFO] [legendarymonuments/]: Registered cosmic dust feature
+[13Jun2026 17:52:24.719] [main/INFO] [legendarymonuments/]: Registered stake feature
+[13Jun2026 17:52:24.721] [main/INFO] [legendarymonuments/]: Registered Ilex Shrine feature
+[13Jun2026 17:52:24.727] [main/INFO] [legendarymonuments/]: Registering Block Entities for legendarymonuments
+[13Jun2026 17:52:24.727] [main/INFO] [legendarymonuments/]: Registered Pedestal Block Entities
+[13Jun2026 17:52:24.727] [main/INFO] [legendarymonuments/]: Registered Legendary Pokemon Pedestal Block Entities
+[13Jun2026 17:52:24.727] [main/INFO] [legendarymonuments/]: Registered Latias Pedestal Block Entity
+[13Jun2026 17:52:24.727] [main/INFO] [legendarymonuments/]: Registered Eternatus Cocoon Block Entity
+[13Jun2026 17:52:24.727] [main/INFO] [legendarymonuments/]: Registered Meltan Box Block Entity
+[13Jun2026 17:52:24.727] [main/INFO] [legendarymonuments/]: Registered Dual Pedestal Block Entities
+[13Jun2026 17:52:24.728] [main/INFO] [legendarymonuments/]: Registered footprint feature
+[13Jun2026 17:52:24.735] [main/INFO] [legendarymonuments/]: Registered footprint placements for all overworld biomes
+[13Jun2026 17:52:24.736] [main/INFO] [legendarymonuments/]: Registered Ilex Shrine feature
+[13Jun2026 17:52:24.737] [main/INFO] [legendarymonuments/]: Registered Ilex Shrine placements for spooky biomes
+[13Jun2026 17:52:24.737] [main/INFO] [legendarymonuments/]: Registered stake feature
+[13Jun2026 17:52:24.738] [main/INFO] [legendarymonuments/]: Registered stake placements for all nether biomes
+[13Jun2026 17:52:24.738] [main/INFO] [legendarymonuments/]: Registered cosmic dust feature
+[13Jun2026 17:52:24.739] [main/INFO] [legendarymonuments/]: Registered cosmic dust placements for all End biomes
+[13Jun2026 17:52:24.743] [main/INFO] [legendarymonuments/]: Registering ore generation...
+[13Jun2026 17:52:24.744] [main/INFO] [legendarymonuments/]: Registering ModPlacedFeatures for legendarymonuments
+[13Jun2026 17:52:24.744] [main/INFO] [legendarymonuments/]: Registering Ancient Rubble ore placed features
+[13Jun2026 17:52:24.744] [main/INFO] [legendarymonuments/]: Registering Galar Particle ore placed features
+[13Jun2026 17:52:24.744] [main/INFO] [legendarymonuments/]: Applying ore generation to biomes...
+[13Jun2026 17:52:24.745] [main/INFO] [legendarymonuments/]: Registering ore generation features...
+[13Jun2026 17:52:24.745] [main/INFO] [legendarymonuments/]: Adding Ancient Rubble ore features to biomes
+[13Jun2026 17:52:24.745] [main/INFO] [legendarymonuments/]: Successfully registered Ancient Rubble ore features
+[13Jun2026 17:52:24.745] [main/INFO] [legendarymonuments/]: Adding Galar Particle ore features to biomes
+[13Jun2026 17:52:24.745] [main/INFO] [legendarymonuments/]: Successfully registered Galar Particle ore features
+[13Jun2026 17:52:24.769] [main/INFO] [legendarymonuments/]: Footprint tracking system initialized. Players will need to find 50 of each footprint type.
+[13Jun2026 17:52:24.770] [main/INFO] [legendarymonuments/]: Legendary Monuments mod initialization complete!
+[13Jun2026 17:52:25.715] [modloading-worker-0/INFO] [ModSharedBootstrap/]: KryptonFNP is now accelerating your Minecraft server's networking stack 🚀
+[13Jun2026 17:52:25.737] [modloading-worker-0/INFO] [com.leclowndu93150.corpsecurioscompat.Main/]: Hello from Gravestone Curios Compat!
+[13Jun2026 17:52:25.739] [modloading-worker-0/INFO] [net.neoforged.neoforge.common.NeoForgeMod/NEOFORGE-MOD]: NeoForge mod loading, version 21.1.233, for MC 1.21.1
+[13Jun2026 17:52:25.823] [modloading-worker-0/INFO] [me.drex.antixray.common.AntiXray/]: Successfully initialized antixray for neoforge
+[13Jun2026 17:52:25.838] [modloading-worker-0/INFO] [Veil/]: Veil is initializing.
+[13Jun2026 17:52:25.906] [modloading-worker-0/INFO] [ModSharedBootstrap/]: Compression will use libdeflate (Linux x86_64), encryption will use OpenSSL 3.x.x (Linux x86_64)
+[13Jun2026 17:52:26.876] [modloading-worker-0/INFO] [cobbleworkers/]: Launching Cobbleworkers 2.0.4+1.7.0
+[13Jun2026 17:52:26.906] [modloading-worker-0/INFO] [ludichat.cobbreeding.Cobbreeding/]: Registering items
+[13Jun2026 17:52:26.934] [modloading-worker-0/INFO] [ludichat.cobbreeding.Cobbreeding/]: Registering data components
+[13Jun2026 17:52:27.109] [modloading-worker-0/INFO] [ludichat.cobbreeding.Cobbreeding/]: Cobblemon Size Variations compatibility enabled
+[13Jun2026 17:52:27.540] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Booting LaxPermissionValidator, permissions will be checked using Minecrafts permission level system, see https://minecraft.fandom.com/wiki/Permission_level
+[13Jun2026 17:52:27.565] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Note: Cobblemon data registries are only loaded once per server instance as Pokémon species are not safe to reload.
+[13Jun2026 17:52:27.565] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblenav:biome_platforms registry
+[13Jun2026 17:52:27.657] [modloading-worker-0/INFO] [cobblenav/]: Registering cobblenav data store types!
+[13Jun2026 17:52:27.743] [modloading-worker-0/INFO] [dragomordor.simpletms.SimpleTMs/]: Using SimpleTMs (2.1.0)
+[13Jun2026 17:52:27.754] [modloading-worker-0/INFO] [dragomordor.simpletms.SimpleTMs/]: Register Mod Items for simpletms
+[13Jun2026 17:52:27.755] [modloading-worker-0/INFO] [dragomordor.simpletms.SimpleTMs/]: Loading default move configs for TMs and TRs
+[13Jun2026 17:52:27.756] [modloading-worker-0/INFO] [dragomordor.simpletms.SimpleTMs/]: Found default moves config file for SimpleTMs for TM moves
+[13Jun2026 17:52:27.756] [modloading-worker-0/INFO] [dragomordor.simpletms.SimpleTMs/]: Found default moves config file for SimpleTMs for TR moves
+[13Jun2026 17:52:27.757] [modloading-worker-0/INFO] [dragomordor.simpletms.SimpleTMs/]: Registering default move TMs and TRs
+[13Jun2026 17:52:27.863] [modloading-worker-0/INFO] [dragomordor.simpletms.SimpleTMs/]: Registering custom TMs and TRs if present
+[13Jun2026 17:52:27.866] [modloading-worker-0/INFO] [dragomordor.simpletms.SimpleTMs/]: Loading excluded moves from config
+[13Jun2026 17:52:27.867] [modloading-worker-0/INFO] [dragomordor.simpletms.SimpleTMs/]: Found excluded moves config file for SimpleTMs
+[13Jun2026 17:52:27.867] [modloading-worker-0/INFO] [dragomordor.simpletms.SimpleTMs/]: Found excluded moves config file for SimpleTMs
+[13Jun2026 17:52:27.868] [modloading-worker-0/INFO] [dragomordor.simpletms.SimpleTMs/]: Found excluded moves config file for SimpleTMs
+[13Jun2026 17:52:27.880] [modloading-worker-0/INFO] [dragomordor.simpletms.SimpleTMs/]: Registering blocks for simpletms
+[13Jun2026 17:52:27.882] [modloading-worker-0/INFO] [dragomordor.simpletms.SimpleTMs/]: Registering block items for simpletms
+[13Jun2026 17:52:27.887] [modloading-worker-0/INFO] [dragomordor.simpletms.SimpleTMs/]: Registering block entities for simpletms
+[13Jun2026 17:52:27.982] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Launching Cobblemon 1.7.3 
+[13Jun2026 17:52:27.997] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Booting ForgePermissionApiPermissionValidator, player permissions will be checked using MinecraftForge' PermissionAPI, non player command sources will use Minecraft' permission level system, see https://docs.minecraftforge.net/en/latest/ and https://minecraft.fandom.com/wiki/Permission_level
+[13Jun2026 17:52:28.051] [modloading-worker-0/INFO] [noisium/]: Loading Noisium.
+[13Jun2026 17:52:28.154] [modloading-worker-0/INFO] [me.wesley1808.servercore.common.ServerCore/]: [ServerCore] Loaded V1.5.17+1.21.1!
+[13Jun2026 17:52:28.268] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method onLoad in copycats-common.mixins.json:foundation.copycat.CopycatBlockEntityMixin from mod copycats because it already exists in com.simibubi.create.content.decoration.copycat.CopycatBlockEntity
+[13Jun2026 17:52:28.309] [modloading-worker-0/INFO] [cobblemonsizevariation/]: Loading sizing algorithms...
+[13Jun2026 17:52:28.348] [modloading-worker-0/INFO] [cobblemonsizevariation/]: Loaded 2 size definitions.
+[13Jun2026 17:52:28.395] [modloading-worker-0/INFO] [cobblemore_lib/]: Initializing Cobblemore Lib
+[13Jun2026 17:52:28.621] [modloading-worker-0/INFO] [cobbledgacha/]: Gacha Machine NeoForge initialized!
+[13Jun2026 17:52:28.654] [modloading-worker-0/INFO] [owo/]: BasiqueEvangelist: what if... iphones
+[13Jun2026 17:52:28.731] [modloading-worker-0/INFO] [CobbleLoots/]: Registering entities
+[13Jun2026 17:52:28.752] [modloading-worker-0/INFO] [CobbleLoots/]: Registering items
+[13Jun2026 17:52:28.820] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.door.CopycatDoorBlock
+[13Jun2026 17:52:28.820] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.door.CopycatDoorBlock
+[13Jun2026 17:52:28.820] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.door.CopycatDoorBlock
+[13Jun2026 17:52:28.820] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useWithoutItem in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.door.CopycatDoorBlock
+[13Jun2026 17:52:28.837] [modloading-worker-0/INFO] [mythsandlegends/]: Successfully loaded loot table configuration v2.
+[13Jun2026 17:52:28.866] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.fluid_pipe.CopycatGlassFluidPipeBlock
+[13Jun2026 17:52:28.867] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.fluid_pipe.CopycatGlassFluidPipeBlock
+[13Jun2026 17:52:28.867] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.fluid_pipe.CopycatGlassFluidPipeBlock
+[13Jun2026 17:52:28.867] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useWithoutItem in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.fluid_pipe.CopycatGlassFluidPipeBlock
+[13Jun2026 17:52:28.891] [modloading-worker-0/INFO] [mythsandlegends/]: Tick Events Registered
+[13Jun2026 17:52:28.996] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-neoforge.mixins.json:foundation.copycat.multistate.MultiStateCopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.foundation.copycat.multistate.MultiStateCopycatBlock
+[13Jun2026 17:52:28.998] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-neoforge.mixins.json:foundation.copycat.multistate.MultiStateCopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.foundation.copycat.multistate.MultiStateCopycatBlock
+[13Jun2026 17:52:28.999] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-neoforge.mixins.json:foundation.copycat.multistate.MultiStateCopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.foundation.copycat.multistate.MultiStateCopycatBlock
+[13Jun2026 17:52:29.000] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useWithoutItem in copycats-neoforge.mixins.json:foundation.copycat.multistate.MultiStateCopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.foundation.copycat.multistate.MultiStateCopycatBlock
+[13Jun2026 17:52:28.998] [modloading-worker-0/INFO] [mythsandlegends/]: Player Events Registered
+[13Jun2026 17:52:29.034] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.sliding_door.CopycatSlidingDoorBlock
+[13Jun2026 17:52:29.035] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.sliding_door.CopycatSlidingDoorBlock
+[13Jun2026 17:52:29.035] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.sliding_door.CopycatSlidingDoorBlock
+[13Jun2026 17:52:29.036] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useWithoutItem in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.sliding_door.CopycatSlidingDoorBlock
+[13Jun2026 17:52:29.050] [modloading-worker-0/INFO] [mythsandlegends/]: Life Cycle Events Registered
+[13Jun2026 17:52:29.111] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.foundation.copycat.CCCopycatBlock
+[13Jun2026 17:52:29.112] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.foundation.copycat.CCCopycatBlock
+[13Jun2026 17:52:29.112] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.foundation.copycat.CCCopycatBlock
+[13Jun2026 17:52:29.112] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useWithoutItem in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.foundation.copycat.CCCopycatBlock
+[13Jun2026 17:52:29.175] [modloading-worker-0/INFO] [mythsandlegends/]: Registered all conditions
+[13Jun2026 17:52:29.219] [modloading-worker-0/INFO] [mythsandlegends/]: Registered C2S network packets for Myths and Legends.
+[13Jun2026 17:52:29.230] [modloading-worker-0/INFO] [mythsandlegends/]: Registered S2C SyncTransformConfigPacket payload type on server.
+[13Jun2026 17:52:29.276] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.button.CopycatButtonBlock
+[13Jun2026 17:52:29.276] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.button.CopycatButtonBlock
+[13Jun2026 17:52:29.276] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.button.CopycatButtonBlock
+[13Jun2026 17:52:29.276] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useWithoutItem in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.button.CopycatButtonBlock
+[13Jun2026 17:52:29.340] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.fence.CopycatFenceBlock
+[13Jun2026 17:52:29.340] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.fence.CopycatFenceBlock
+[13Jun2026 17:52:29.340] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.fence.CopycatFenceBlock
+[13Jun2026 17:52:29.340] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useWithoutItem in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.fence.CopycatFenceBlock
+[13Jun2026 17:52:29.360] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.fence_gate.CopycatFenceGateBlock
+[13Jun2026 17:52:29.360] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.fence_gate.CopycatFenceGateBlock
+[13Jun2026 17:52:29.360] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.fence_gate.CopycatFenceGateBlock
+[13Jun2026 17:52:29.361] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useWithoutItem in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.fence_gate.CopycatFenceGateBlock
+[13Jun2026 17:52:29.409] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.ladder.CopycatLadderBlock
+[13Jun2026 17:52:29.410] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.ladder.CopycatLadderBlock
+[13Jun2026 17:52:29.411] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.ladder.CopycatLadderBlock
+[13Jun2026 17:52:29.411] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useWithoutItem in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.ladder.CopycatLadderBlock
+[13Jun2026 17:52:29.431] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.pressure_plate.CopycatPressurePlateBlock
+[13Jun2026 17:52:29.431] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.pressure_plate.CopycatPressurePlateBlock
+[13Jun2026 17:52:29.431] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.pressure_plate.CopycatPressurePlateBlock
+[13Jun2026 17:52:29.432] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useWithoutItem in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.pressure_plate.CopycatPressurePlateBlock
+[13Jun2026 17:52:29.450] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.pressure_plate.CopycatWeightedPressurePlate
+[13Jun2026 17:52:29.451] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.pressure_plate.CopycatWeightedPressurePlate
+[13Jun2026 17:52:29.451] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.pressure_plate.CopycatWeightedPressurePlate
+[13Jun2026 17:52:29.451] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useWithoutItem in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.pressure_plate.CopycatWeightedPressurePlate
+[13Jun2026 17:52:29.493] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.stairs.CopycatStairsBlock
+[13Jun2026 17:52:29.493] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.stairs.CopycatStairsBlock
+[13Jun2026 17:52:29.493] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.stairs.CopycatStairsBlock
+[13Jun2026 17:52:29.493] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useWithoutItem in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.stairs.CopycatStairsBlock
+[13Jun2026 17:52:29.508] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.trapdoor.CopycatTrapdoorBlock
+[13Jun2026 17:52:29.509] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.trapdoor.CopycatTrapdoorBlock
+[13Jun2026 17:52:29.509] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.trapdoor.CopycatTrapdoorBlock
+[13Jun2026 17:52:29.509] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useWithoutItem in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.trapdoor.CopycatTrapdoorBlock
+[13Jun2026 17:52:29.526] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.wall.CopycatWallBlock
+[13Jun2026 17:52:29.527] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.wall.CopycatWallBlock
+[13Jun2026 17:52:29.527] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.wall.CopycatWallBlock
+[13Jun2026 17:52:29.527] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useWithoutItem in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.wall.CopycatWallBlock
+[13Jun2026 17:52:29.574] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.shaft.CopycatShaftBlock
+[13Jun2026 17:52:29.575] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.shaft.CopycatShaftBlock
+[13Jun2026 17:52:29.577] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.shaft.CopycatShaftBlock
+[13Jun2026 17:52:29.577] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useWithoutItem in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.shaft.CopycatShaftBlock
+[13Jun2026 17:52:29.600] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-neoforge.mixins.json:foundation.copycat.multistate.MultiStateCopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.cogwheel.CopycatCogWheelBlock
+[13Jun2026 17:52:29.601] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-neoforge.mixins.json:foundation.copycat.multistate.MultiStateCopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.cogwheel.CopycatCogWheelBlock
+[13Jun2026 17:52:29.601] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-neoforge.mixins.json:foundation.copycat.multistate.MultiStateCopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.cogwheel.CopycatCogWheelBlock
+[13Jun2026 17:52:29.601] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useWithoutItem in copycats-neoforge.mixins.json:foundation.copycat.multistate.MultiStateCopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.cogwheel.CopycatCogWheelBlock
+[13Jun2026 17:52:29.659] [modloading-worker-0/WARN] [mixin/]: Static binding violation: PRIVATE @Overwrite method readChunk in c2me-rewrites-chunk-system.mixins.json:async_serialization.MixinThreadedAnvilChunkStorage from mod c2me_rewrites_chunk_system cannot reduce visibiliy of PUBLIC target method, visibility will be upgraded.
+[13Jun2026 17:52:29.722] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.fluid_pipe.CopycatFluidPipeBlock
+[13Jun2026 17:52:29.723] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.fluid_pipe.CopycatFluidPipeBlock
+[13Jun2026 17:52:29.723] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.fluid_pipe.CopycatFluidPipeBlock
+[13Jun2026 17:52:29.723] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useWithoutItem in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.fluid_pipe.CopycatFluidPipeBlock
+[13Jun2026 17:52:29.727] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Starting the Best Spawner...
+[13Jun2026 17:52:29.755] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Loaded 7 spawning condition types.
+[13Jun2026 17:52:29.764] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.pane.CopycatPaneBlock
+[13Jun2026 17:52:29.765] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.pane.CopycatPaneBlock
+[13Jun2026 17:52:29.765] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.pane.CopycatPaneBlock
+[13Jun2026 17:52:29.765] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useWithoutItem in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.pane.CopycatPaneBlock
+[13Jun2026 17:52:29.842] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method onLoad in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockEntityMixin from mod copycats because it already exists in com.copycatsplus.copycats.foundation.copycat.CCCopycatBlockEntity
+[13Jun2026 17:52:29.848] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method onLoad in copycats-neoforge.mixins.json:foundation.copycat.multistate.MultiStateCopycatBlockEntityMixin from mod copycats because it already exists in com.copycatsplus.copycats.foundation.copycat.multistate.MultiStateCopycatBlockEntity
+[13Jun2026 17:52:29.862] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Loaded 6 spawnable position types.
+[13Jun2026 17:52:29.892] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Loaded 3 spawn detail types.
+[13Jun2026 17:52:29.894] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method onLoad in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockEntityMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.shaft.CopycatShaftBlockEntity
+[13Jun2026 17:52:29.902] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method onLoad in copycats-neoforge.mixins.json:foundation.copycat.multistate.MultiStateCopycatBlockEntityMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.cogwheel.CopycatCogWheelBlockEntity
+[13Jun2026 17:52:29.919] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method onLoad in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockEntityMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.fluid_pipe.CopycatFluidPipeBlockEntity
+[13Jun2026 17:52:29.927] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method onLoad in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockEntityMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.fluid_pipe.CopycatStraightPipeBlockEntity
+[13Jun2026 17:52:29.934] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method onLoad in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockEntityMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.sliding_door.CopycatSlidingDoorBlockEntity
+[13Jun2026 17:52:30.114] [modloading-worker-0/INFO] [net.blay09.mods.balm.neoforge.config.NeoForgeBalmConfig/]: Registering config for waystones:common (COMMON) with 34 properties.
+[13Jun2026 17:52:30.259] [modloading-worker-0/INFO] [catchrate-display/]: [CatchRateDisplay] NeoForge init
+[13Jun2026 17:52:30.298] [modloading-worker-0/INFO] [cobblemonraiddens/]: Initialising cobblemonraiddens
+[13Jun2026 17:52:30.688] [modloading-worker-0/INFO] [thedarkcolour.kotlinforforge.neoforge.test.KotlinForForge/]: Kotlin For Forge Enabled!
+[13Jun2026 17:52:30.767] [modloading-worker-0/INFO] [com.simibubi.create.Create/]: Create 6.0.10 initializing! Commit hash: ac0c444d9828da3453ae8cc65338e8de063286fb
+[13Jun2026 17:52:30.868] [modloading-worker-0/INFO] [be.florens.expandability.ExpandAbility/]: ExpandAbility here, who dis?
+[13Jun2026 17:52:30.987] [modloading-worker-0/INFO] [fightorflight/]: Hello neoforge from Fight or Flight
+[13Jun2026 17:52:31.257] [modloading-worker-0/INFO] [zamega/]: Zamega Mod 正在初始化!
+[13Jun2026 17:52:31.605] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-common.mixins.json:copycat.step.CopycatStepBlockMixin from mod copycats because it already exists in com.simibubi.create.content.decoration.copycat.CopycatStepBlock
+[13Jun2026 17:52:31.618] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-common.mixins.json:copycat.panel.CopycatPanelBlockMixin from mod copycats because it already exists in com.simibubi.create.content.decoration.copycat.CopycatPanelBlock
+[13Jun2026 17:52:31.618] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-common.mixins.json:copycat.panel.CopycatPanelBlockMixin from mod copycats because it already exists in com.simibubi.create.content.decoration.copycat.CopycatPanelBlock
+[13Jun2026 17:52:31.618] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-common.mixins.json:copycat.panel.CopycatPanelBlockMixin from mod copycats because it already exists in com.simibubi.create.content.decoration.copycat.CopycatPanelBlock
+[13Jun2026 17:52:33.597] [modloading-worker-0/INFO] [Create: Interiors/]: Create: Interiors v0.6.1 initializing! Create version: 6.0.10 on platform: NeoForge
+[13Jun2026 17:52:33.655] [modloading-worker-0/INFO] [dev.ryanhcode.sable.Sable/]: Sable loaded!
+[13Jun2026 17:52:40.657] [modloading-sync-worker/INFO] [com.tom.createores.CreateOreExcavation/]: Loaded Create Ore Excavation config file createoreexcavation-common.toml
+[13Jun2026 17:52:40.746] [modloading-worker-0/INFO] [voicechat/]: [voicechat] Compatibility version 20
+[13Jun2026 17:52:40.749] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Initializing...
+[13Jun2026 17:52:40.753] [NeoForge Version Check/INFO] [net.neoforged.fml.VersionChecker/]: [krypton_fnp] Starting version check at https://mvnc.pkg.one/update/mod/krypton_fnp/forge_update.json
+[13Jun2026 17:52:40.757] [Cobblemon Showdown/INFO] [com.cobblemon.mod.common.Cobblemon/]: Starting showdown service...
+[13Jun2026 17:52:40.800] [Cobblemon Showdown/INFO] [mega_showdown/]: Showdown files are up to date (v1.0.0).
+[13Jun2026 17:52:40.883] [modloading-worker-0/INFO] [com.tom.createores.CreateOreExcavation/]: Create Ore Excavation starting
+[13Jun2026 17:52:40.886] [modloading-worker-0/INFO] [STDOUT/]: [toni.lib.TxniLib:onInitialize:75]: TxniLib onInitialize!
+[13Jun2026 17:52:40.958] [modloading-worker-0/INFO] [voicechat/]: [voicechat] Loading plugins
+[13Jun2026 17:52:41.058] [modloading-worker-0/INFO] [voicechat/]: [voicechat] Loaded 0 plugin(s)
+[13Jun2026 17:52:41.058] [modloading-worker-0/INFO] [voicechat/]: [voicechat] Initializing plugins
+[13Jun2026 17:52:41.059] [modloading-worker-0/INFO] [voicechat/]: [voicechat] Initialized 0 plugin(s)
+[13Jun2026 17:52:41.439] [NeoForge Version Check/INFO] [net.neoforged.fml.VersionChecker/]: [krypton_fnp] Found status: OUTDATED Current: 0.2.28.1-1.21.1 Target: 26.2.1-1.21.1
+[13Jun2026 17:52:41.440] [NeoForge Version Check/INFO] [net.neoforged.fml.VersionChecker/]: [create_connected] Starting version check at https://raw.githubusercontent.com/hlysine/create_connected/main/update.json
+[13Jun2026 17:52:41.979] [NeoForge Version Check/INFO] [net.neoforged.fml.VersionChecker/]: [create_connected] Found status: OUTDATED Current: 1.2.0-mc1.21.1 Target: 1.2.2-mc1.21.1
+[13Jun2026 17:52:41.980] [NeoForge Version Check/INFO] [net.neoforged.fml.VersionChecker/]: [chipped] Starting version check at https://api.modrinth.com/updates/BAscRYKm/forge_updates.json
+[13Jun2026 17:52:42.306] [NeoForge Version Check/INFO] [net.neoforged.fml.VersionChecker/]: [chipped] Found status: BETA Current: 4.0.2 Target: null
+[13Jun2026 17:52:42.306] [NeoForge Version Check/INFO] [net.neoforged.fml.VersionChecker/]: [mr_lasers_fakemonpack] Starting version check at https://api.modrinth.com/updates/MkY2yZlo/forge_updates.json?neoforge=only
+[13Jun2026 17:52:42.570] [NeoForge Version Check/INFO] [net.neoforged.fml.VersionChecker/]: [mr_lasers_fakemonpack] Found status: OUTDATED Current: 1.5.5 Target: 1.5.5+mod
+[13Jun2026 17:52:42.570] [NeoForge Version Check/INFO] [net.neoforged.fml.VersionChecker/]: [mr_more_radicaltrainers] Starting version check at https://api.modrinth.com/updates/kXl4B00S/forge_updates.json?neoforge=only
+[13Jun2026 17:52:42.830] [NeoForge Version Check/INFO] [net.neoforged.fml.VersionChecker/]: [mr_more_radicaltrainers] Found status: OUTDATED Current: 1.8 Target: 1.8+mod
+[13Jun2026 17:52:42.830] [NeoForge Version Check/INFO] [net.neoforged.fml.VersionChecker/]: [dynamictreesplus] Starting version check at https://github.com/DynamicTreesTeam/DynamicTreesVersionInfo/blob/master/DynamicTreesPlus.json?raw=true
+[13Jun2026 17:52:43.072] [NeoForge Version Check/INFO] [net.neoforged.fml.VersionChecker/]: [dynamictreesplus] Found status: BETA Current: 1.3.2 Target: null
+[13Jun2026 17:52:43.076] [NeoForge Version Check/INFO] [net.neoforged.fml.VersionChecker/]: [copycats] Starting version check at https://raw.githubusercontent.com/copycats-plus/copycats/multiloader/update.json
+[13Jun2026 17:52:43.254] [NeoForge Version Check/INFO] [net.neoforged.fml.VersionChecker/]: [copycats] Found status: AHEAD Current: 3.0.4+mc.1.21.1-neoforge Target: null
+[13Jun2026 17:52:43.255] [NeoForge Version Check/INFO] [net.neoforged.fml.VersionChecker/]: [voicechat] Starting version check at https://update.maxhenkel.de/neoforge/voicechat
+[13Jun2026 17:52:43.938] [NeoForge Version Check/INFO] [net.neoforged.fml.VersionChecker/]: [voicechat] Found status: BETA Current: 1.21.1-2.6.18 Target: 1.21.1-2.6.18
+[13Jun2026 17:52:43.939] [NeoForge Version Check/INFO] [net.neoforged.fml.VersionChecker/]: [createoreexcavation] Starting version check at https://raw.githubusercontent.com/tom5454/Create-Ore-Excavation/main/version-check.json
+[13Jun2026 17:52:44.105] [NeoForge Version Check/INFO] [net.neoforged.fml.VersionChecker/]: [createoreexcavation] Found status: BETA Current: 1.6.8 Target: 1.6.8
+[13Jun2026 17:52:44.105] [NeoForge Version Check/INFO] [net.neoforged.fml.VersionChecker/]: [create] Starting version check at https://api.modrinth.com/updates/create/forge_updates.json?neoforge=only
+[13Jun2026 17:52:44.359] [NeoForge Version Check/INFO] [net.neoforged.fml.VersionChecker/]: [create] Found status: OUTDATED Current: 6.0.10 Target: 6.0.10+mc1.21.1
+[13Jun2026 17:52:44.359] [NeoForge Version Check/INFO] [net.neoforged.fml.VersionChecker/]: [gravestone] Starting version check at https://update.maxhenkel.de/neoforge/gravestone
+[13Jun2026 17:52:44.525] [NeoForge Version Check/INFO] [net.neoforged.fml.VersionChecker/]: [gravestone] Found status: BETA Current: 1.21.1-1.0.37 Target: 1.21.1-1.0.37
+[13Jun2026 17:52:46.281] [Cobblemon Showdown/INFO] [com.cobblemon.mod.common.Cobblemon/]: Showdown has been started!
+[13Jun2026 17:52:46.287] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the mega_showdown:mega_showdown/custom_status registry
+[13Jun2026 17:52:46.292] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the mega_showdown:mega_showdown/showdown/moves registry
+[13Jun2026 17:52:46.295] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the mega_showdown:mega_showdown/showdown/abilities registry
+[13Jun2026 17:52:46.299] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the mega_showdown:mega_showdown/showdown/conditions registry
+[13Jun2026 17:52:46.302] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the mega_showdown:mega_showdown/showdown/held_items registry
+[13Jun2026 17:52:46.306] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the mega_showdown:mega_showdown/showdown/typecharts registry
+[13Jun2026 17:52:46.309] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the mega_showdown:mega_showdown/showdown/scripts registry
+[13Jun2026 17:52:46.313] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:molang registry
+[13Jun2026 17:52:46.318] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:species_features registry
+[13Jun2026 17:52:46.319] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:global_species_features registry
+[13Jun2026 17:52:46.322] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:species_feature_assignments registry
+[13Jun2026 17:52:46.359] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:action_effects registry
+[13Jun2026 17:52:46.369] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:moves registry
+[13Jun2026 17:52:46.378] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:abilities registry
+[13Jun2026 17:52:46.384] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:behaviours registry
+[13Jun2026 17:52:46.385] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:species registry
+[13Jun2026 17:52:46.385] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:species_additions registry
+[13Jun2026 17:52:46.385] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:pokeballs registry
+[13Jun2026 17:52:46.389] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:properties_tab_completion registry
+[13Jun2026 17:52:46.389] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:spawn_detail_presets registry
+[13Jun2026 17:52:46.401] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:spawn_rules registry
+[13Jun2026 17:52:46.440] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:mechanics registry
+[13Jun2026 17:52:46.440] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:bag_items registry
+[13Jun2026 17:52:46.442] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:held_items registry
+[13Jun2026 17:52:46.451] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:dialogues registry
+[13Jun2026 17:52:46.455] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:natural_materials registry
+[13Jun2026 17:52:46.460] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:fossils registry
+[13Jun2026 17:52:46.475] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:npc_preset registry
+[13Jun2026 17:52:46.482] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:npc registry
+[13Jun2026 17:52:46.487] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:dex_entries registry
+[13Jun2026 17:52:46.489] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:dex_entry_additions registry
+[13Jun2026 17:52:46.495] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:dexes registry
+[13Jun2026 17:52:46.499] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:dex_additions registry
+[13Jun2026 17:52:46.503] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:cosmetic_items registry
+[13Jun2026 17:52:46.508] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:callbacks registry
+[13Jun2026 17:52:46.511] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:unlockable_pc_box_wallpapers registry
+[13Jun2026 17:52:46.516] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:marks registry
+[13Jun2026 17:52:46.521] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:starters registry
+[13Jun2026 17:52:46.536] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:spawn_pool_world registry
+[13Jun2026 17:52:46.540] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:pokerods registry
+[13Jun2026 17:52:46.566] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:berries registry
+[13Jun2026 17:52:46.573] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:seasonings registry
+[13Jun2026 17:52:46.589] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:pokemon_interactions registry
+[13Jun2026 17:52:46.594] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:spawn_bait_effects registry
+[13Jun2026 17:52:46.601] [modloading-worker-0/INFO] [com.cobblemon.mod.common.Cobblemon/]: Registered the cobblemon:ride_settings registry
+[13Jun2026 17:52:46.814] [modloading-sync-worker/WARN] [com.mk2525.vsfluidlink.VsFluidLinkMod/]: Create BlockStressValues class not found
+[13Jun2026 17:52:47.397] [modloading-worker-0/INFO] [com.mrh0.createaddition.CreateAddition/]: Create Crafts & Additions Initialized!
+[13Jun2026 17:52:48.572] [modloading-sync-worker/INFO] [cobblemonsizevariation/]: Registering packets for Cobblemon Size Variations
+[13Jun2026 17:52:48.684] [main/WARN] [net.minecraft.server.dedicated.DedicatedServerProperties/]: You specified a resource pack without providing a sha1 hash. Pack will be updated on the client only if you change the name of the pack.
+[13Jun2026 17:52:48.687] [main/WARN] [net.minecraft.server.dedicated.DedicatedServerProperties/]: Failed to parse resource pack prompt 'This server requires a resource pack for Cobblemon content. Please accept to continue.'
+com.google.gson.JsonSyntaxException: com.google.gson.stream.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 1 column 9 path $
+	at MC-BOOTSTRAP/com.google.gson@2.10.1/com.google.gson.JsonParser.parseReader(JsonParser.java:76) ~[gson-2.10.1.jar%2394!/:?]
+	at MC-BOOTSTRAP/com.google.gson@2.10.1/com.google.gson.JsonParser.parseString(JsonParser.java:51) ~[gson-2.10.1.jar%2394!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.network.chat.Component$Serializer.fromJson(Component.java:175) ~[server-1.21.1-20240808.144430-srg.jar%23218!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.dedicated.DedicatedServerProperties.parseResourcePackPrompt(DedicatedServerProperties.java:143) ~[server-1.21.1-20240808.144430-srg.jar%23218!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.dedicated.DedicatedServerProperties.getServerPackInfo(DedicatedServerProperties.java:179) ~[server-1.21.1-20240808.144430-srg.jar%23218!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.dedicated.DedicatedServerProperties.<init>(DedicatedServerProperties.java:117) ~[server-1.21.1-20240808.144430-srg.jar%23218!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.dedicated.DedicatedServerProperties.fromFile(DedicatedServerProperties.java:132) ~[server-1.21.1-20240808.144430-srg.jar%23218!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.dedicated.DedicatedServerSettings.<init>(DedicatedServerSettings.java:12) ~[server-1.21.1-20240808.144430-srg.jar%23218!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.Main.main(Main.java:125) ~[server-1.21.1-20240808.144430-srg.jar%23218!/:?]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[?:?]
+	at MC-BOOTSTRAP/fml_loader@4.0.42/net.neoforged.fml.loading.targets.CommonLaunchHandler.runTarget(CommonLaunchHandler.java:136) ~[loader-4.0.42.jar%2359!/:4.0]
+	at MC-BOOTSTRAP/fml_loader@4.0.42/net.neoforged.fml.loading.targets.CommonLaunchHandler.serverService(CommonLaunchHandler.java:128) ~[loader-4.0.42.jar%2359!/:4.0]
+	at MC-BOOTSTRAP/fml_loader@4.0.42/net.neoforged.fml.loading.targets.CommonServerLaunchHandler.runService(CommonServerLaunchHandler.java:32) ~[loader-4.0.42.jar%2359!/:4.0]
+	at MC-BOOTSTRAP/fml_loader@4.0.42/net.neoforged.fml.loading.targets.CommonLaunchHandler.lambda$launchService$4(CommonLaunchHandler.java:118) ~[loader-4.0.42.jar%2359!/:4.0]
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.LaunchServiceHandlerDecorator.launch(LaunchServiceHandlerDecorator.java:30) [modlauncher-11.0.5.jar%2364!/:?]
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:53) [modlauncher-11.0.5.jar%2364!/:?]
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:71) [modlauncher-11.0.5.jar%2364!/:?]
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.Launcher.run(Launcher.java:103) [modlauncher-11.0.5.jar%2364!/:?]
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.Launcher.main(Launcher.java:74) [modlauncher-11.0.5.jar%2364!/:?]
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:26) [modlauncher-11.0.5.jar%2364!/:?]
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:23) [modlauncher-11.0.5.jar%2364!/:?]
+	at cpw.mods.bootstraplauncher@2.0.2/cpw.mods.bootstraplauncher.BootstrapLauncher.run(BootstrapLauncher.java:210) [bootstraplauncher-2.0.2.jar:?]
+	at cpw.mods.bootstraplauncher@2.0.2/cpw.mods.bootstraplauncher.BootstrapLauncher.main(BootstrapLauncher.java:69) [bootstraplauncher-2.0.2.jar:?]
+Caused by: com.google.gson.stream.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 1 column 9 path $
+	at MC-BOOTSTRAP/com.google.gson@2.10.1/com.google.gson.stream.JsonReader.syntaxError(JsonReader.java:1659) ~[gson-2.10.1.jar%2394!/:?]
+	at MC-BOOTSTRAP/com.google.gson@2.10.1/com.google.gson.stream.JsonReader.checkLenient(JsonReader.java:1465) ~[gson-2.10.1.jar%2394!/:?]
+	at MC-BOOTSTRAP/com.google.gson@2.10.1/com.google.gson.stream.JsonReader.doPeek(JsonReader.java:551) ~[gson-2.10.1.jar%2394!/:?]
+	at MC-BOOTSTRAP/com.google.gson@2.10.1/com.google.gson.stream.JsonReader.peek(JsonReader.java:433) ~[gson-2.10.1.jar%2394!/:?]
+	at MC-BOOTSTRAP/com.google.gson@2.10.1/com.google.gson.JsonParser.parseReader(JsonParser.java:71) ~[gson-2.10.1.jar%2394!/:?]
+	... 23 more
+[13Jun2026 17:52:48.690] [main/WARN] [net.minecraft.server.dedicated.DedicatedServerProperties/]: Failed to parse 'jmk-cobblepack' into UUID
+[13Jun2026 17:52:48.826] [main/INFO] [com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService/]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[13Jun2026 17:52:49.236] [main/WARN] [net.minecraft.server.Main/]: Failed to load world data from ./world/level.dat
+java.nio.file.AccessDeniedException: ./world/level.dat
+	at java.base/sun.nio.fs.UnixException.translateToIOException(UnixException.java:90) ~[?:?]
+	at java.base/sun.nio.fs.UnixException.rethrowAsIOException(UnixException.java:106) ~[?:?]
+	at java.base/sun.nio.fs.UnixException.rethrowAsIOException(UnixException.java:111) ~[?:?]
+	at java.base/sun.nio.fs.UnixFileSystemProvider.newByteChannel(UnixFileSystemProvider.java:261) ~[?:?]
+	at java.base/java.nio.file.Files.newByteChannel(Files.java:380) ~[?:?]
+	at java.base/java.nio.file.Files.newByteChannel(Files.java:432) ~[?:?]
+	at java.base/java.nio.file.spi.FileSystemProvider.newInputStream(FileSystemProvider.java:420) ~[?:?]
+	at java.base/java.nio.file.Files.newInputStream(Files.java:160) ~[?:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.nbt.NbtIo.readCompressed(NbtIo.java:33) ~[server-1.21.1-20240808.144430-srg.jar%23218!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.world.level.storage.LevelStorageSource.readLevelDataTagRaw(LevelStorageSource.java:221) ~[server-1.21.1-20240808.144430-srg.jar%23218!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.world.level.storage.LevelStorageSource.readLevelDataTagFixed(LevelStorageSource.java:225) ~[server-1.21.1-20240808.144430-srg.jar%23218!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.world.level.storage.LevelStorageSource$LevelStorageAccess.getDataTag(LevelStorageSource.java:499) ~[server-1.21.1-20240808.144430-srg.jar%23218!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.world.level.storage.LevelStorageSource$LevelStorageAccess.getDataTag(LevelStorageSource.java:490) ~[server-1.21.1-20240808.144430-srg.jar%23218!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.Main.main(Main.java:146) ~[server-1.21.1-20240808.144430-srg.jar%23218!/:?]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[?:?]
+	at MC-BOOTSTRAP/fml_loader@4.0.42/net.neoforged.fml.loading.targets.CommonLaunchHandler.runTarget(CommonLaunchHandler.java:136) ~[loader-4.0.42.jar%2359!/:4.0]
+	at MC-BOOTSTRAP/fml_loader@4.0.42/net.neoforged.fml.loading.targets.CommonLaunchHandler.serverService(CommonLaunchHandler.java:128) ~[loader-4.0.42.jar%2359!/:4.0]
+	at MC-BOOTSTRAP/fml_loader@4.0.42/net.neoforged.fml.loading.targets.CommonServerLaunchHandler.runService(CommonServerLaunchHandler.java:32) ~[loader-4.0.42.jar%2359!/:4.0]
+	at MC-BOOTSTRAP/fml_loader@4.0.42/net.neoforged.fml.loading.targets.CommonLaunchHandler.lambda$launchService$4(CommonLaunchHandler.java:118) ~[loader-4.0.42.jar%2359!/:4.0]
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.LaunchServiceHandlerDecorator.launch(LaunchServiceHandlerDecorator.java:30) [modlauncher-11.0.5.jar%2364!/:?]
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:53) [modlauncher-11.0.5.jar%2364!/:?]
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:71) [modlauncher-11.0.5.jar%2364!/:?]
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.Launcher.run(Launcher.java:103) [modlauncher-11.0.5.jar%2364!/:?]
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.Launcher.main(Launcher.java:74) [modlauncher-11.0.5.jar%2364!/:?]
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:26) [modlauncher-11.0.5.jar%2364!/:?]
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:23) [modlauncher-11.0.5.jar%2364!/:?]
+	at cpw.mods.bootstraplauncher@2.0.2/cpw.mods.bootstraplauncher.BootstrapLauncher.run(BootstrapLauncher.java:210) [bootstraplauncher-2.0.2.jar:?]
+	at cpw.mods.bootstraplauncher@2.0.2/cpw.mods.bootstraplauncher.BootstrapLauncher.main(BootstrapLauncher.java:69) [bootstraplauncher-2.0.2.jar:?]
+[13Jun2026 17:52:49.239] [main/INFO] [net.minecraft.server.Main/]: Attempting to use fallback
+[13Jun2026 17:52:49.240] [main/ERROR] [net.minecraft.server.Main/]: Failed to load world data from ./world/level.dat_old
+java.nio.file.AccessDeniedException: ./world/level.dat_old
+	at java.base/sun.nio.fs.UnixException.translateToIOException(UnixException.java:90) ~[?:?]
+	at java.base/sun.nio.fs.UnixException.rethrowAsIOException(UnixException.java:106) ~[?:?]
+	at java.base/sun.nio.fs.UnixException.rethrowAsIOException(UnixException.java:111) ~[?:?]
+	at java.base/sun.nio.fs.UnixFileSystemProvider.newByteChannel(UnixFileSystemProvider.java:261) ~[?:?]
+	at java.base/java.nio.file.Files.newByteChannel(Files.java:380) ~[?:?]
+	at java.base/java.nio.file.Files.newByteChannel(Files.java:432) ~[?:?]
+	at java.base/java.nio.file.spi.FileSystemProvider.newInputStream(FileSystemProvider.java:420) ~[?:?]
+	at java.base/java.nio.file.Files.newInputStream(Files.java:160) ~[?:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.nbt.NbtIo.readCompressed(NbtIo.java:33) ~[server-1.21.1-20240808.144430-srg.jar%23218!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.world.level.storage.LevelStorageSource.readLevelDataTagRaw(LevelStorageSource.java:221) ~[server-1.21.1-20240808.144430-srg.jar%23218!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.world.level.storage.LevelStorageSource.readLevelDataTagFixed(LevelStorageSource.java:225) ~[server-1.21.1-20240808.144430-srg.jar%23218!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.world.level.storage.LevelStorageSource$LevelStorageAccess.getDataTag(LevelStorageSource.java:499) ~[server-1.21.1-20240808.144430-srg.jar%23218!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.world.level.storage.LevelStorageSource$LevelStorageAccess.getDataTagFallback(LevelStorageSource.java:494) ~[server-1.21.1-20240808.144430-srg.jar%23218!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.Main.main(Main.java:155) ~[server-1.21.1-20240808.144430-srg.jar%23218!/:?]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[?:?]
+	at MC-BOOTSTRAP/fml_loader@4.0.42/net.neoforged.fml.loading.targets.CommonLaunchHandler.runTarget(CommonLaunchHandler.java:136) ~[loader-4.0.42.jar%2359!/:4.0]
+	at MC-BOOTSTRAP/fml_loader@4.0.42/net.neoforged.fml.loading.targets.CommonLaunchHandler.serverService(CommonLaunchHandler.java:128) ~[loader-4.0.42.jar%2359!/:4.0]
+	at MC-BOOTSTRAP/fml_loader@4.0.42/net.neoforged.fml.loading.targets.CommonServerLaunchHandler.runService(CommonServerLaunchHandler.java:32) ~[loader-4.0.42.jar%2359!/:4.0]
+	at MC-BOOTSTRAP/fml_loader@4.0.42/net.neoforged.fml.loading.targets.CommonLaunchHandler.lambda$launchService$4(CommonLaunchHandler.java:118) ~[loader-4.0.42.jar%2359!/:4.0]
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.LaunchServiceHandlerDecorator.launch(LaunchServiceHandlerDecorator.java:30) [modlauncher-11.0.5.jar%2364!/:?]
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:53) [modlauncher-11.0.5.jar%2364!/:?]
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:71) [modlauncher-11.0.5.jar%2364!/:?]
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.Launcher.run(Launcher.java:103) [modlauncher-11.0.5.jar%2364!/:?]
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.Launcher.main(Launcher.java:74) [modlauncher-11.0.5.jar%2364!/:?]
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:26) [modlauncher-11.0.5.jar%2364!/:?]
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:23) [modlauncher-11.0.5.jar%2364!/:?]
+	at cpw.mods.bootstraplauncher@2.0.2/cpw.mods.bootstraplauncher.BootstrapLauncher.run(BootstrapLauncher.java:210) [bootstraplauncher-2.0.2.jar:?]
+	at cpw.mods.bootstraplauncher@2.0.2/cpw.mods.bootstraplauncher.BootstrapLauncher.main(BootstrapLauncher.java:69) [bootstraplauncher-2.0.2.jar:?]
+[13Jun2026 17:52:49.242] [main/ERROR] [net.minecraft.server.Main/]: Failed to load world data from ./world/level.dat and ./world/level.dat_old. World files may be corrupted. Shutting down.
